@@ -1,0 +1,11 @@
+{
+  "id": "f6406774-df2f-4440-86f1-a68a0d48d79a",
+  "name": "products:write",
+  "description": "Create and update product data via the ProductOpener API",
+  "protocol": "openid-connect",
+  "attributes": {
+    "include.in.token.scope": "true",
+    "display.on.consent.screen": "true",
+    "consent.screen.text": "Create and update product data"
+  }
+}

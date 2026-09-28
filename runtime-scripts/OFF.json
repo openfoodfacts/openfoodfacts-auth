@@ -20,7 +20,8 @@
     "openid",
     "profile",
     "roles",
-    "email"
+    "email",
+    "off-api"
   ],
   "description": "High privilege client used for testing",
   "directAccessGrantsEnabled": true,

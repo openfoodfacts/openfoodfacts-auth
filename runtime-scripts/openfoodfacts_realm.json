@@ -741,28 +741,31 @@
           "consentRequired": false,
           "config": {
             "user.session.note": "clientAddress",
-            "id.token.claim": "true",
-            "access.token.claim": "true",
-            "claim.name": "clientAddress",
-            "jsonType.label": "String"
-          }
-        }
-      ],
-      "defaultClientScopes": [
-        "web-origins",
-        "acr",
-        "profile",
-        "roles",
-        "email"
-      ],
-      "optionalClientScopes": [
-        "address",
-        "phone",
-        "offline_access",
-        "microprofile-jwt"
-      ]
-    },
-    {
+             "id.token.claim": "true",
+             "access.token.claim": "true",
+             "claim.name": "clientAddress",
+             "jsonType.label": "String"
+           }
+         }
+       ],
+       "defaultClientScopes": [
+         "web-origins",
+         "acr",
+         "profile",
+         "roles",
+         "email",
+         "off-api",
+         "products:read",
+         "products:write"
+       ],
+       "optionalClientScopes": [
+         "address",
+         "phone",
+         "offline_access",
+         "microprofile-jwt"
+       ]
+     },
+     {
       "id": "4753f77d-ecb7-4944-9959-1321e7ef7b9a",
       "clientId": "realm-management",
       "name": "${client_realm-management}",
@@ -1387,6 +1390,54 @@
         "consent.screen.text": "${offlineAccessScopeConsentText}",
         "display.on.consent.screen": "true"
       }
+    },
+    {
+      "id": "400fc1a5-e2e7-403e-b76b-fb1b45df2ea5",
+      "name": "off-api",
+      "description": "Audience scope for the ProductOpener API (Open Food Facts, Open Beauty Facts, Open Pet Food Facts, Open Products Facts)",
+      "protocol": "openid-connect",
+      "attributes": {
+        "include.in.token.scope": "false",
+        "display.on.consent.screen": "false",
+        "consent.screen.text": ""
+      },
+      "protocolMappers": [
+        {
+          "id": "45af4a3b-3cd0-4fa5-8b70-511bc5435ea8",
+          "name": "off-api audience",
+          "protocol": "openid-connect",
+          "protocolMapper": "oidc-audience-mapper",
+          "consentRequired": false,
+          "config": {
+            "included.custom.audience": "off-api",
+            "id.token.claim": "false",
+            "access.token.claim": "true",
+            "userinfo.token.claim": "false"
+          }
+        }
+      ]
+    },
+    {
+      "id": "54de9610-c39f-42ed-b51f-48145582e2a3",
+      "name": "products:read",
+      "description": "Read product data via the ProductOpener API",
+      "protocol": "openid-connect",
+      "attributes": {
+        "include.in.token.scope": "true",
+        "display.on.consent.screen": "true",
+        "consent.screen.text": "Read product data"
+      }
+    },
+    {
+      "id": "f6406774-df2f-4440-86f1-a68a0d48d79a",
+      "name": "products:write",
+      "description": "Create and update product data via the ProductOpener API",
+      "protocol": "openid-connect",
+      "attributes": {
+        "include.in.token.scope": "true",
+        "display.on.consent.screen": "true",
+        "consent.screen.text": "Create and update product data"
+      }
     }
   ],
   "defaultDefaultClientScopes": [
@@ -1395,13 +1446,16 @@
     "email",
     "roles",
     "web-origins",
-    "acr"
+    "acr",
+    "off-api",
+    "products:read"
   ],
   "defaultOptionalClientScopes": [
     "offline_access",
     "address",
     "phone",
-    "microprofile-jwt"
+    "microprofile-jwt",
+    "products:write"
   ],
   "browserSecurityHeaders": {
     "contentSecurityPolicyReportOnly": "",

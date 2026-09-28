@@ -95,6 +95,44 @@ else
   echo "$(date -u) *** Adding name to token profile [ignore duplicate errors] ***"
   /opt/keycloak/bin/kcadm.sh create client-scopes/e100d014-3f1d-4075-9777-643deeda8811/protocol-mappers/add-models -r openfoodfacts -f /opt/off/name_profile.json
 
+  # Add the API audience and standard scopes so that access tokens are bound to the ProductOpener API.
+  # Note the realm update above does not process clientScopes or clients, so this is done explicitly here.
+  # See AUDIENCE_AND_SCOPES.md for details.
+  echo "$(date -u) *** Configuring API audience and standard scopes ***"
+  for SCOPE_FILE in client_scope_off_api.json client_scope_products_read.json client_scope_products_write.json
+  do
+    case "$SCOPE_FILE" in
+      client_scope_off_api.json) SCOPE_NAME="off-api" ;;
+      client_scope_products_read.json) SCOPE_NAME="products:read" ;;
+      client_scope_products_write.json) SCOPE_NAME="products:write" ;;
+    esac
+    echo "$(date -u) *** Checking if client scope $SCOPE_NAME exists ***"
+    EXISTING_SCOPE=$(/opt/keycloak/bin/kcadm.sh get client-scopes -r openfoodfacts --fields name 2> /dev/null | grep -cF "\"$SCOPE_NAME\"")
+    if [[ "$EXISTING_SCOPE" == "0" ]]; then
+      echo "$(date -u) *** Creating client scope $SCOPE_NAME ***"
+      /opt/keycloak/bin/kcadm.sh create client-scopes -r openfoodfacts -f /opt/off/$SCOPE_FILE || true
+    fi
+  done
+
+  # Bind all tokens to the API audience and allow reading product data by default
+  echo "$(date -u) *** Assigning realm default client scopes ***"
+  /opt/keycloak/bin/kcadm.sh update default-default-client-scopes/400fc1a5-e2e7-403e-b76b-fb1b45df2ea5 -r openfoodfacts &> /dev/null || true
+  /opt/keycloak/bin/kcadm.sh update default-default-client-scopes/54de9610-c39f-42ed-b51f-48145582e2a3 -r openfoodfacts &> /dev/null || true
+  /opt/keycloak/bin/kcadm.sh update default-optional-client-scopes/f6406774-df2f-4440-86f1-a68a0d48d79a -r openfoodfacts &> /dev/null || true
+
+  # Assign the API scopes to the first-party clients
+  for CLIENT_ID in hoppscotch ProductOpener; do
+    echo "$(date -u) *** Assigning API scopes to client $CLIENT_ID ***"
+    CLIENT_UUID=$(/opt/keycloak/bin/kcadm.sh get clients/?clientId=$CLIENT_ID -r openfoodfacts --fields id 2> /dev/null | sed -n 's/.*"id"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/p' | head -1)
+    if [[ -n "$CLIENT_UUID" ]]; then
+      for SCOPE_UUID in 400fc1a5-e2e7-403e-b76b-fb1b45df2ea5 54de9610-c39f-42ed-b51f-48145582e2a3 f6406774-df2f-4440-86f1-a68a0d48d79a; do
+        /opt/keycloak/bin/kcadm.sh update clients/$CLIENT_UUID/default-client-scopes/$SCOPE_UUID -r openfoodfacts &> /dev/null || true
+      done
+    else
+      echo "$(date -u) *** Client $CLIENT_ID not found, skipping ***"
+    fi
+  done
+
   cp /opt/off/image_id ~/off/deployed_image_id
 fi
 

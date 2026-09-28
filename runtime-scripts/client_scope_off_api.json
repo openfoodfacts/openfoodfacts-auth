@@ -1,0 +1,26 @@
+{
+  "id": "400fc1a5-e2e7-403e-b76b-fb1b45df2ea5",
+  "name": "off-api",
+  "description": "Audience scope for the ProductOpener API (Open Food Facts, Open Beauty Facts, Open Pet Food Facts, Open Products Facts)",
+  "protocol": "openid-connect",
+  "attributes": {
+    "include.in.token.scope": "false",
+    "display.on.consent.screen": "false",
+    "consent.screen.text": ""
+  },
+  "protocolMappers": [
+    {
+      "id": "45af4a3b-3cd0-4fa5-8b70-511bc5435ea8",
+      "name": "off-api audience",
+      "protocol": "openid-connect",
+      "protocolMapper": "oidc-audience-mapper",
+      "consentRequired": false,
+      "config": {
+        "included.custom.audience": "off-api",
+        "id.token.claim": "false",
+        "access.token.claim": "true",
+        "userinfo.token.claim": "false"
+      }
+    }
+  ]
+}

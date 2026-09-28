@@ -1,0 +1,11 @@
+{
+  "id": "54de9610-c39f-42ed-b51f-48145582e2a3",
+  "name": "products:read",
+  "description": "Read product data via the ProductOpener API",
+  "protocol": "openid-connect",
+  "attributes": {
+    "include.in.token.scope": "true",
+    "display.on.consent.screen": "true",
+    "consent.screen.text": "Read product data"
+  }
+}
