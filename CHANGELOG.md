@@ -1,5 +1,32 @@
 # Changelog
 
+## [0.3.1](https://github.com/openfoodfacts/openfoodfacts-auth/compare/v0.3.0...v0.3.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* Add translations for password reset actions ([#466](https://github.com/openfoodfacts/openfoodfacts-auth/issues/466)) ([5189fd6](https://github.com/openfoodfacts/openfoodfacts-auth/commit/5189fd6d02e34af893aa0d62b64737e69864122b))
+* Incorrect PostgreSQL IP address for production ([#451](https://github.com/openfoodfacts/openfoodfacts-auth/issues/451)) ([fb42965](https://github.com/openfoodfacts/openfoodfacts-auth/commit/fb42965861ba8a0a6d5e5bba6d0bd65b9aad7910))
+* Run migrations as a specfic user rather than using the default root user ([#461](https://github.com/openfoodfacts/openfoodfacts-auth/issues/461)) ([1c43b7d](https://github.com/openfoodfacts/openfoodfacts-auth/commit/1c43b7d12664a80988326a11e21b41e07c880a2b))
+
+
+### Technical
+
+* Add language mappings to crowdin.yml ([#368](https://github.com/openfoodfacts/openfoodfacts-auth/issues/368)) ([6e15112](https://github.com/openfoodfacts/openfoodfacts-auth/commit/6e15112686edb6d99f584c53fdc7273e48434d16))
+* **deps-dev:** bump @babel/runtime from 7.29.10 to 7.29.16 ([#484](https://github.com/openfoodfacts/openfoodfacts-auth/issues/484)) ([deb9a8c](https://github.com/openfoodfacts/openfoodfacts-auth/commit/deb9a8c56dac2ef799af057fc9c50b42f6677dca))
+* **deps-dev:** bump cross-spawn from 7.0.6 to 7.1.2 ([#487](https://github.com/openfoodfacts/openfoodfacts-auth/issues/487)) ([dbbd55b](https://github.com/openfoodfacts/openfoodfacts-auth/commit/dbbd55b217bfa7e91d333993ad36b62eb4b3a020))
+* **deps-dev:** bump fast-uri from 3.1.8 to 3.1.9 ([#468](https://github.com/openfoodfacts/openfoodfacts-auth/issues/468)) ([395d7b5](https://github.com/openfoodfacts/openfoodfacts-auth/commit/395d7b546f5b8c2022f04cbc2e90bb64bc6fa76b))
+* **deps-dev:** bump fast-xml-parser from 5.11.2 to 5.12.1 ([#479](https://github.com/openfoodfacts/openfoodfacts-auth/issues/479)) ([b849814](https://github.com/openfoodfacts/openfoodfacts-auth/commit/b8498149d19dc05b1e60d24739cee39b39cf0456))
+* **deps-dev:** bump qs from 6.16.0 to 6.17.1 ([#469](https://github.com/openfoodfacts/openfoodfacts-auth/issues/469)) ([1c79ac7](https://github.com/openfoodfacts/openfoodfacts-auth/commit/1c79ac7d3a56b510c05ac19b0365660d8d468e8b))
+* **deps-dev:** bump the maven-dev group with 3 updates ([#471](https://github.com/openfoodfacts/openfoodfacts-auth/issues/471)) ([960240b](https://github.com/openfoodfacts/openfoodfacts-auth/commit/960240bae407ee7c4d7e41c6b0995e8d7934050f))
+* **deps-dev:** bump the npm-dev group with 26 updates ([#473](https://github.com/openfoodfacts/openfoodfacts-auth/issues/473)) ([08b7c4f](https://github.com/openfoodfacts/openfoodfacts-auth/commit/08b7c4f4d1b2528c144d92586a9dfe82ecab132e))
+* **deps:** bump ip-address from 10.7.3 to 10.7.5 ([#464](https://github.com/openfoodfacts/openfoodfacts-auth/issues/464)) ([9e486a2](https://github.com/openfoodfacts/openfoodfacts-auth/commit/9e486a2fedfa94df349784192dfa61b5051a6ae3))
+* **deps:** bump the github-actions group with 2 updates ([#472](https://github.com/openfoodfacts/openfoodfacts-auth/issues/472)) ([6b6f60b](https://github.com/openfoodfacts/openfoodfacts-auth/commit/6b6f60bea93477b10c4a27f126fa9dc60f0f0529))
+* **deps:** bump the github-actions group with 7 updates ([#482](https://github.com/openfoodfacts/openfoodfacts-auth/issues/482)) ([8220138](https://github.com/openfoodfacts/openfoodfacts-auth/commit/8220138ef1de8cc220989eed05077a12210cb222))
+* **deps:** bump undici from 6.28.1 to 6.29.1 ([#465](https://github.com/openfoodfacts/openfoodfacts-auth/issues/465)) ([4d841fb](https://github.com/openfoodfacts/openfoodfacts-auth/commit/4d841fb9f2e260d811b661ceee1129598e27191f))
+* gh actions-lock ([#477](https://github.com/openfoodfacts/openfoodfacts-auth/issues/477)) ([86e19cc](https://github.com/openfoodfacts/openfoodfacts-auth/commit/86e19ccdb03e62540c304581f5b0582f105d95b2))
+* replace pull_request_target with pull_request ([#486](https://github.com/openfoodfacts/openfoodfacts-auth/issues/486)) ([f95bda1](https://github.com/openfoodfacts/openfoodfacts-auth/commit/f95bda14a2f05cfc867d2582e85869f7ebed30d9))
+
 ## [0.3.0](https://github.com/openfoodfacts/openfoodfacts-auth/compare/v0.2.2...v0.3.0) (2026-10-12)
 
 
