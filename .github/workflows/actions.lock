@@ -4,12 +4,12 @@
 version: 'v0.0.3'
 workflows:
     '.github/workflows/auto-assign-pr.yml':
-        - 'toshimaru/auto-author-assign@v3.1.0'
+        - 'toshimaru/auto-author-assign@v3.1.1'
     '.github/workflows/codeql.yml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/setup-java@v6.1.0'
+        - 'actions/setup-java@v6.3.0'
         - 'cardinalby/export-env-action@2.2.3'
-        - 'github/codeql-action@v4.39.1'
+        - 'github/codeql-action@v4.39.5'
     '.github/workflows/container-build.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/download-artifact@v8.0.2'
@@ -21,22 +21,22 @@ workflows:
         - 'docker/metadata-action@v6.2.0'
         - 'docker/setup-buildx-action@v4.4.1'
         - 'docker/setup-qemu-action@v4.4.0'
-        - 'sigstore/cosign-installer@v3.9.1'
+        - 'sigstore/cosign-installer@v4.1.4'
     '.github/workflows/container-deploy.yml':
         - 'appleboy/ssh-action@master'
         - 'fountainhead/action-wait-for-check@v1.2.0'
     '.github/workflows/dependency-review.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/dependency-review-action@v5.0.0'
+        - 'actions/dependency-review-action@v5.0.1'
         - 'cardinalby/export-env-action@2.2.3'
     '.github/workflows/github-projects.yml':
         - 'actions/add-to-project@main'
-        - 'actions/add-to-project@v2.0.0'
+        - 'actions/add-to-project@v2.0.1'
     '.github/workflows/label.yml':
         - 'actions/labeler@v7.0.0'
     '.github/workflows/maven.yml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/setup-java@v6.1.0'
+        - 'actions/setup-java@v6.3.0'
         - 'advanced-security/maven-dependency-submission-action@v6.0.1'
         - 'cardinalby/export-env-action@2.2.3'
         - 'codecov/codecov-action@v7.1.1'
@@ -45,7 +45,7 @@ workflows:
     '.github/workflows/release-please.yml':
         - 'googleapis/release-please-action@v5.0.0'
     '.github/workflows/semantic-pr.yml':
-        - 'amannn/action-semantic-pull-request@v6.1.2'
+        - 'amannn/action-semantic-pull-request@v6.1.4'
     '.github/workflows/update-keycloak-version.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-node@v7.1.0'
@@ -61,9 +61,9 @@ dependencies:
         commit: 'sha1-f2c1f1fa649a891be84948ea89b5dfba1526ef05'
         owner_id: 44036562
         repo_id: 454132203
-    'actions/add-to-project@v2.0.0':
-        ref: 'v2.0.0'
-        commit: 'sha1-5afcf98fcd03f1c2f92c3c83f58ae24323cc57fd'
+    'actions/add-to-project@v2.0.1':
+        ref: 'v2.0.1'
+        commit: 'sha1-f2c1f1fa649a891be84948ea89b5dfba1526ef05'
         owner_id: 44036562
         repo_id: 454132203
     'actions/checkout@v7.0.1':
@@ -71,9 +71,9 @@ dependencies:
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'actions/dependency-review-action@v5.0.0':
-        ref: 'v5.0.0'
-        commit: 'sha1-a1d282b36b6f3519aa1f3fc636f609c47dddb294'
+    'actions/dependency-review-action@v5.0.1':
+        ref: 'v5.0.1'
+        commit: 'sha1-bbc44d14a204704ccc493733616cd1e93a0321ec'
         owner_id: 44036562
         repo_id: 476372928
     'actions/download-artifact@v8.0.2':
@@ -91,9 +91,9 @@ dependencies:
         commit: 'sha1-bf12e9b00b37c5c0ca2b87b79b2daf7891dbda13'
         owner_id: 44036562
         repo_id: 177139928
-    'actions/setup-java@v6.1.0':
-        ref: 'v6.1.0'
-        commit: 'sha1-b843ebf9b913146b38da2eaa7aeddf76074ae1ad'
+    'actions/setup-java@v6.3.0':
+        ref: 'v6.3.0'
+        commit: 'sha1-d1374f8ac74474200d16ef8ecee22c7ae7a51880'
         owner_id: 44036562
         repo_id: 196057608
     'actions/setup-node@v7.1.0':
@@ -111,9 +111,9 @@ dependencies:
         commit: 'sha1-a64327a7329c9939cf675e458452febe1894a70c'
         owner_id: 71494179
         repo_id: 511865960
-    'amannn/action-semantic-pull-request@v6.1.2':
-        ref: 'v6.1.2'
-        commit: 'sha1-2252a14e810aa9b85c2d560bd7070c802206ecf6'
+    'amannn/action-semantic-pull-request@v6.1.4':
+        ref: 'v6.1.4'
+        commit: 'sha1-66e72920af32222769c386d81f89656ebcb6d6d5'
         owner_id: 4038316
         repo_id: 220418983
     'appleboy/ssh-action@master':
@@ -163,9 +163,9 @@ dependencies:
         commit: 'sha1-5a908a24814494009c4bb27c242ea38c93c593be'
         owner_id: 25503917
         repo_id: 233649566
-    'github/codeql-action@v4.39.1':
-        ref: 'v4.39.1'
-        commit: 'sha1-9b3254085494b55a0f7c4c2b3d2d52cc712ce370'
+    'github/codeql-action@v4.39.5':
+        ref: 'v4.39.5'
+        commit: 'sha1-915412ff23e8b7659517e607487dbeae018f2934'
         owner_id: 9919
         repo_id: 259445878
     'googleapis/release-please-action@v5.0.0':
@@ -178,9 +178,9 @@ dependencies:
         commit: 'sha1-3fdaf1c8b3f8e5b0f88753d9cb3c9c779370b3ef'
         owner_id: 580888
         repo_id: 172572552
-    'sigstore/cosign-installer@v3.9.1':
-        ref: 'v3.9.1'
-        commit: 'sha1-398d4b0eeef1380460a10c8013a76f728fb906ac'
+    'sigstore/cosign-installer@v4.1.4':
+        ref: 'v4.1.4'
+        commit: 'sha1-881c63bd87e38389154debd8331404ce7ca8a3ab'
         owner_id: 71096353
         repo_id: 351211695
     'stefanzweifel/git-auto-commit-action@v7.2.1':
@@ -188,8 +188,8 @@ dependencies:
         commit: 'sha1-d0b01107b5db882071f96de5dd4b54961ea93f4c'
         owner_id: 1080923
         repo_id: 191163758
-    'toshimaru/auto-author-assign@v3.1.0':
-        ref: 'v3.1.0'
-        commit: 'sha1-a78a94b219445cece8ccf0d45fec60af449f212a'
+    'toshimaru/auto-author-assign@v3.1.1':
+        ref: 'v3.1.1'
+        commit: 'sha1-415448809ea5ba0e171b251632720b009df3d8d6'
         owner_id: 803398
         repo_id: 255515795
