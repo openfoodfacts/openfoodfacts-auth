@@ -2,8 +2,14 @@ name: Check for a Keycloak version change
 
 on:
   pull_request:
-    branches:
+    branches: 
       - main
+    # The Keycloak version check can only produce changes to these files
+    # (pom.xml, Dockerfile, theme/**) – skip runs for unrelated PRs.
+    paths:
+      - 'pom.xml'
+      - 'Dockerfile'
+      - 'theme/**'
 
 env:
   REGISTRY: ghcr.io
