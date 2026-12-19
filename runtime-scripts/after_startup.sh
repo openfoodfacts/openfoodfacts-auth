@@ -96,6 +96,7 @@ else
   # smtpServer.host
   # smtpServer.password
   # smtpServer.port
+  # smtpServer.starttls
   # smtpServer.user
   printf "$REALM_SETTINGS" \
     "$REALM_DISPLAY_NAME" \
@@ -104,6 +105,7 @@ else
     "$SMTP_SERVER" \
     "$SMTP_PASSWORD" \
     "$SMTP_PORT" \
+    "${SMTP_STARTTLS:-true}" \
     "$SMTP_USER" \
     > ~/off/interpolated_realm_settings.json
 
