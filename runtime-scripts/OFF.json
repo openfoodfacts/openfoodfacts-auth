@@ -20,7 +20,8 @@
     "openid",
     "profile",
     "roles",
-    "email"
+    "email",
+    "kc-admin-api"
   ],
   "description": "High privilege client used for testing",
   "directAccessGrantsEnabled": true,
@@ -35,8 +36,7 @@
     "address",
     "phone",
     "offline_access",
-    "microprofile-jwt",
-    "kc-admin-api"
+    "microprofile-jwt"
   ],
   "protocol": "openid-connect",
   "protocolMappers": [
