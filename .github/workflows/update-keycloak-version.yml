@@ -4,6 +4,12 @@ on:
   pull_request:
     branches: 
       - main
+    # The Keycloak version check can only produce changes to these files
+    # (pom.xml, Dockerfile, theme/**) – skip runs for unrelated PRs.
+    paths:
+      - 'pom.xml'
+      - 'Dockerfile'
+      - 'theme/**'
 
 env:
   REGISTRY: ghcr.io
@@ -27,10 +33,12 @@ jobs:
         with:
           # Need this to ensure we don't get a detached head
           ref: ${{ github.head_ref }}
-          # We can't use GITHUB_TOKEN here because, github actions can't trigger actions
-          # see: https://docs.github.com/en/actions/security-guides/automatic-token-authentication#using-the-github_token-in-a-workflow
-          # So this is a personal access token
-          token: ${{ secrets.RELEASE_PLEASE_TOKEN }}
+          # Prefer RELEASE_PLEASE_TOKEN so the auto-commit can trigger downstream workflows
+          # (https://docs.github.com/en/actions/security-guides/automatic-token-authentication#using-the-github_token-in-a-workflow).
+          # Falls back to GITHUB_TOKEN when RELEASE_PLEASE_TOKEN is not usable for this run
+          # (e.g. not available for Dependabot-triggered pull requests) — the checkout itself
+          # then runs with GITHUB_TOKEN, which is sufficient to read the repo.
+          token: ${{ secrets.RELEASE_PLEASE_TOKEN || secrets.GITHUB_TOKEN }}
 
       # NodeJS is used to update the keycloak version
       - uses: actions/setup-node@v7.1.0
@@ -43,7 +51,7 @@ jobs:
           npm ci
           make update_keycloak_version
 
-      - name: Commit and push chnages from Keycloak upgrade
+      - name: Commit and push changes from Keycloak upgrade
         uses: stefanzweifel/git-auto-commit-action@v7.2.1
         with:
           commit_message: 'Additional changes for Keycloak update'
