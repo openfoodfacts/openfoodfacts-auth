@@ -164,6 +164,9 @@ export async function getKeycloakHeaders() {
   // Note we need to use the OFF client here as the test_client doesn't have permission to read users
   formData.append('client_id', 'OFF');
   formData.append('client_secret', process.env.OFF_CLIENT_SECRET || '');
+  // Needed for Admin API calls. The scope is optional on the client so that
+  // normal login tokens don't get the Admin API audience.
+  formData.append('scope', 'kc-admin-api');
 
   const tokenUrl = `${keycloakRealmUrl}/protocol/openid-connect/token`;
 
