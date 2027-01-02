@@ -10,7 +10,7 @@ RUN --mount=type=cache,target=/root/.m2 set -x && \
     export SKIP_INTEGRATION_TESTS=true && \
     mvn -B package
 
-FROM quay.io/keycloak/keycloak:26.8.0 AS base
+FROM quay.io/keycloak/keycloak:26.8.4 AS base
 # Base image that the test and production images derive from.
 # Note the version number above is set by the update_keycloak_version.mjs script, so no need to edit manually
 
@@ -35,6 +35,7 @@ ENV KC_MIGRATIONS_PASSWORD=test-migrations
 ENV KC_HOSTNAME_STRICT=false
 ENV KC_HOSTNAME_BACKCHANNEL_DYNAMIC=false
 ENV SMTP_SERVER=smtp
+ENV SMTP_STARTTLS=false
 ENV KEYCLOAK_STARTUP=test
 
 # Note have to put the following in a separate script as RUN doesn't seem to cope with starting a background process (& suffix)

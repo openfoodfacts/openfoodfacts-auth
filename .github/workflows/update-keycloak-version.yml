@@ -41,7 +41,7 @@ jobs:
           token: ${{ secrets.RELEASE_PLEASE_TOKEN || secrets.GITHUB_TOKEN }}
 
       # NodeJS is used to update the keycloak version
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: lts/*
 
@@ -51,7 +51,7 @@ jobs:
           npm ci
           make update_keycloak_version
 
-      - name: Commit and push changes from Keycloak upgrade
-        uses: stefanzweifel/git-auto-commit-action@v7.2.1
+      - name: Commit and push chnages from Keycloak upgrade
+        uses: stefanzweifel/git-auto-commit-action@v7.3.1
         with:
           commit_message: 'Additional changes for Keycloak update'
