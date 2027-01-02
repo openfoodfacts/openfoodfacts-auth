@@ -5,6 +5,7 @@ on:
     branches:
       - main
     paths:
+      - '.github/workflows/update-keycloak-version.yml'
       - 'pom.xml'
       - 'Dockerfile'
 
