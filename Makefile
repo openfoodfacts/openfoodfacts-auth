@@ -7,11 +7,42 @@ SHELL := $(shell which bash)
 # Docker command to use when running as a dependency (shallow clone)
 DOCKER_RUN=COMPOSE_FILE=${COMPOSE_FILE_RUN} docker
 
-# Initialises Playwright for tests. Note this requires sudo access
+# How to run Playwright: "local" uses the browsers installed on the host,
+# "docker" uses the official image (useful when the host distro isn't
+# Playwright compatible). Override with e.g. `make test PLAYWRIGHT_RUNNER=docker`.
+PLAYWRIGHT_RUNNER ?= local
+
+# Use the installed Playwright version so the image always matches the CLI in
+# node_modules (dependabot keeps package.json/package-lock.json up to date).
+# Uses host networking as the tests reach Keycloak, the test client and smtp4dev
+# on the host's published ports.
+PLAYWRIGHT_VERSION = $(shell node -p "require('@playwright/test/package.json').version" 2>/dev/null)
+PLAYWRIGHT_IMAGE ?= mcr.microsoft.com/playwright:v$(PLAYWRIGHT_VERSION)
+PLAYWRIGHT_DOCKER_RUN = docker run --rm \
+	--network host \
+	--ipc host \
+	--user $(shell id -u):$(shell id -g) \
+	-e HOME=/tmp \
+	-e npm_config_cache=/tmp/.npm \
+	-e CI \
+	--add-host auth.openfoodfacts.localhost:127.0.0.1 \
+	-v "$(CURDIR):/work" \
+	-w /work \
+	$(PLAYWRIGHT_IMAGE)
+
 # Not currently using webkit as it fails intermittently
+ifeq ($(PLAYWRIGHT_RUNNER),docker)
+PLAYWRIGHT = $(PLAYWRIGHT_DOCKER_RUN)
+PLAYWRIGHT_INIT =
+else
+PLAYWRIGHT =
+PLAYWRIGHT_INIT = npx playwright install --with-deps chromium firefox
+endif
+
+# Installs the NPM packages used by the tests, and the browsers when running locally.
 init:
 	npm ci
-	npx playwright install --with-deps chromium firefox
+	$(PLAYWRIGHT_INIT)
 
 install:
 	mvn clean install
@@ -70,11 +101,11 @@ remove_externals:
 	docker volume rm ${COMPOSE_PROJECT_NAME}_pgdata
 
 test: up
-	npx playwright test ${args}
+	$(PLAYWRIGHT) npx playwright test ${args}
 
 # Update expected screen shots. Need to be able to run this from CI in order to get a consistent environment
 update_screenshots: up
-	npx playwright test --update-snapshots changed screenshots.spec.ts
+	$(PLAYWRIGHT) npx playwright test --update-snapshots changed screenshots.spec.ts
 
 # We keep a copy of the Keycloak themes in our own source control so that we can easily see diffs after keycloak upgrades.
 # These themese aren't actually used in the deployment, they are just for reference

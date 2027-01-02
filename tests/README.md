@@ -6,6 +6,13 @@ We recommend using the "Playwright Test for VSCode" plugin.
 
 `make init` will install the required NPM packages and any Playwright dependencies for the current version (sudo privileges may be required).
 
+If your distro isn't supported by Playwright, you can run it inside the official Docker image instead. Use `PLAYWRIGHT_RUNNER=docker` with the relevant targets (Docker and host networking are required):
+
+```
+make init PLAYWRIGHT_RUNNER=docker
+make test PLAYWRIGHT_RUNNER=docker
+```
+
 `make up` needs to be run at least once on the local Keycloak realm to configure a test client.
 
 # Test Client
