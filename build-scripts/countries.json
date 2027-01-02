@@ -6,6 +6,9 @@
     "country_code_3": {
       "en": "AFG"
     },
+    "currency_codes": {
+      "en": "AFN"
+    },
     "language_codes": {
       "en": "ps,prs"
     },
@@ -156,6 +159,9 @@
     "country_code_3": {
       "en": "ALA"
     },
+    "currency_codes": {
+      "en": "EUR"
+    },
     "language_codes": {
       "en": "sv"
     },
@@ -244,6 +250,12 @@
       "wo": "Dunu Aland",
       "yo": "Àwọn Erékùṣù Åland",
       "zh": "奥兰群岛"
+    },
+    "osm_relation": {
+      "en": "1650407"
+    },
+    "wikidata": {
+      "en": "Q5689"
     }
   },
   "en:albania": {
@@ -252,6 +264,9 @@
     },
     "country_code_3": {
       "en": "ALB"
+    },
+    "currency_codes": {
+      "en": "ALL"
     },
     "language_codes": {
       "en": "sq"
@@ -463,6 +478,9 @@
     "country_code_3": {
       "en": "DZA"
     },
+    "currency_codes": {
+      "en": "DZD"
+    },
     "language_codes": {
       "en": "ar,fr"
     },
@@ -616,6 +634,9 @@
     "country_code_3": {
       "en": "ASM"
     },
+    "currency_codes": {
+      "en": "USD"
+    },
     "language_codes": {
       "en": "en,sm"
     },
@@ -707,6 +728,9 @@
     },
     "osm_relation": {
       "en": "2177187"
+    },
+    "wikidata": {
+      "en": "Q16641"
     }
   },
   "en:andorra": {
@@ -715,6 +739,9 @@
     },
     "country_code_3": {
       "en": "AND"
+    },
+    "currency_codes": {
+      "en": "EUR"
     },
     "language_codes": {
       "en": "ca,es,fr,pt"
@@ -870,6 +897,9 @@
     "country_code_3": {
       "en": "AGO"
     },
+    "currency_codes": {
+      "en": "AOA"
+    },
     "language_codes": {
       "en": "pt"
     },
@@ -1022,6 +1052,9 @@
     "country_code_3": {
       "en": "AIA"
     },
+    "currency_codes": {
+      "en": "XCD"
+    },
     "language_codes": {
       "en": "en"
     },
@@ -1107,6 +1140,9 @@
     },
     "osm_relation": {
       "en": "2177161"
+    },
+    "wikidata": {
+      "en": "Q25228"
     }
   },
   "en:antarctic": {
@@ -1154,6 +1190,9 @@
     },
     "osm_node": {
       "en": "36966060"
+    },
+    "wikidata": {
+      "en": "Q51"
     }
   },
   "en:antarctica": {
@@ -1293,6 +1332,9 @@
     "country_code_3": {
       "en": "ATG"
     },
+    "currency_codes": {
+      "en": "XCD"
+    },
     "language_codes": {
       "en": "en"
     },
@@ -1413,6 +1455,9 @@
     },
     "osm_relation": {
       "en": "536900"
+    },
+    "wikidata": {
+      "en": "Q781"
     }
   },
   "en:argentina": {
@@ -1421,6 +1466,9 @@
     },
     "country_code_3": {
       "en": "ARG"
+    },
+    "currency_codes": {
+      "en": "ARS"
     },
     "language_codes": {
       "en": "es"
@@ -1574,6 +1622,9 @@
     },
     "country_code_3": {
       "en": "ARM"
+    },
+    "currency_codes": {
+      "en": "AMD"
     },
     "language_codes": {
       "en": "hy"
@@ -1731,6 +1782,9 @@
     },
     "country_code_3": {
       "en": "ABW"
+    },
+    "currency_codes": {
+      "en": "AWG"
     },
     "language_codes": {
       "en": "nl,pap"
@@ -1918,6 +1972,9 @@
     "country_code_3": {
       "en": "AUS"
     },
+    "currency_codes": {
+      "en": "AUD"
+    },
     "language_codes": {
       "en": "en"
     },
@@ -2082,6 +2139,9 @@
     "country_code_3": {
       "en": "AUT"
     },
+    "currency_codes": {
+      "en": "EUR"
+    },
     "ecobalyse_is_part_of_eu": {
       "en": "yes"
     },
@@ -2244,6 +2304,9 @@
     "country_code_3": {
       "en": "AZE"
     },
+    "currency_codes": {
+      "en": "AZN"
+    },
     "language_codes": {
       "en": "az"
     },
@@ -2404,6 +2467,9 @@
     "country_code_3": {
       "en": "BHR"
     },
+    "currency_codes": {
+      "en": "BHD"
+    },
     "language_codes": {
       "en": "ar"
     },
@@ -2543,6 +2609,9 @@
     },
     "country_code_3": {
       "en": "BGD"
+    },
+    "currency_codes": {
+      "en": "BDT"
     },
     "language_codes": {
       "en": "bn"
@@ -2692,6 +2761,9 @@
     "country_code_3": {
       "en": "BRB"
     },
+    "currency_codes": {
+      "en": "BBD"
+    },
     "language_codes": {
       "en": "en"
     },
@@ -2825,6 +2897,9 @@
     },
     "country_code_3": {
       "en": "BLR"
+    },
+    "currency_codes": {
+      "en": "BYN"
     },
     "language_codes": {
       "en": "ru,be"
@@ -2980,6 +3055,9 @@
     },
     "country_code_3": {
       "en": "BEL"
+    },
+    "currency_codes": {
+      "en": "EUR"
     },
     "ecobalyse_is_part_of_eu": {
       "en": "yes"
@@ -3138,6 +3216,9 @@
     "country_code_3": {
       "en": "BLZ"
     },
+    "currency_codes": {
+      "en": "BZD"
+    },
     "language_codes": {
       "en": "en"
     },
@@ -3278,6 +3359,9 @@
     },
     "country_code_3": {
       "en": "BEN"
+    },
+    "currency_codes": {
+      "en": "XOF"
     },
     "language_codes": {
       "en": "fr"
@@ -3430,6 +3514,9 @@
     "country_code_3": {
       "en": "BMU"
     },
+    "currency_codes": {
+      "en": "BMD"
+    },
     "language_codes": {
       "en": "en"
     },
@@ -3526,6 +3613,9 @@
     },
     "osm_relation": {
       "en": "1993208"
+    },
+    "wikidata": {
+      "en": "Q23635"
     }
   },
   "en:bhutan": {
@@ -3534,6 +3624,9 @@
     },
     "country_code_3": {
       "en": "BTN"
+    },
+    "currency_codes": {
+      "en": "BTN,INR"
     },
     "language_codes": {
       "en": "dz"
@@ -3679,6 +3772,9 @@
     },
     "country_code_3": {
       "en": "BOL"
+    },
+    "currency_codes": {
+      "en": "BOB"
     },
     "language_codes": {
       "en": "es,gn,ay,qu"
@@ -3898,6 +3994,9 @@
     "country_code_3": {
       "en": "BIH"
     },
+    "currency_codes": {
+      "en": "BAM"
+    },
     "language_codes": {
       "en": "hr,sr,bs"
     },
@@ -4045,6 +4144,9 @@
     },
     "country_code_3": {
       "en": "BWA"
+    },
+    "currency_codes": {
+      "en": "BWP"
     },
     "language_codes": {
       "en": "en,tn"
@@ -4198,6 +4300,9 @@
     "country_code_3": {
       "en": "BVT"
     },
+    "currency_codes": {
+      "en": "NOK"
+    },
     "language_codes": {
       "en": ""
     },
@@ -4265,6 +4370,9 @@
     },
     "osm_way": {
       "en": "682115159"
+    },
+    "wikidata": {
+      "en": "Q23408"
     }
   },
   "en:brazil": {
@@ -4273,6 +4381,9 @@
     },
     "country_code_3": {
       "en": "BRA"
+    },
+    "currency_codes": {
+      "en": "BRL"
     },
     "language_codes": {
       "en": "pt"
@@ -4435,8 +4546,11 @@
     "country_code_3": {
       "en": "IOT"
     },
+    "currency_codes": {
+      "en": "USD"
+    },
     "language_codes": {
-      "en": ""
+      "en": "en"
     },
     "name": {
       "af": "Britse Indiese Oseaangebied",
@@ -4503,6 +4617,9 @@
     },
     "osm_relation": {
       "en": "1993867"
+    },
+    "wikidata": {
+      "en": "Q43448"
     }
   },
   "en:british-virgin-islands": {
@@ -4511,6 +4628,9 @@
     },
     "country_code_3": {
       "en": "VGB"
+    },
+    "currency_codes": {
+      "en": "USD"
     },
     "language_codes": {
       "en": "en"
@@ -4596,6 +4716,9 @@
     },
     "osm_relation": {
       "en": "1993867"
+    },
+    "wikidata": {
+      "en": "Q25305"
     }
   },
   "en:brunei": {
@@ -4604,6 +4727,9 @@
     },
     "country_code_3": {
       "en": "BRN"
+    },
+    "currency_codes": {
+      "en": "BND"
     },
     "language_codes": {
       "en": "ms"
@@ -4748,6 +4874,9 @@
     },
     "country_code_3": {
       "en": "BGR"
+    },
+    "currency_codes": {
+      "en": "EUR"
     },
     "ecobalyse_is_part_of_eu": {
       "en": "yes"
@@ -4914,6 +5043,9 @@
     "country_code_3": {
       "en": "BFA"
     },
+    "currency_codes": {
+      "en": "XOF"
+    },
     "language_codes": {
       "en": "fr"
     },
@@ -5059,6 +5191,9 @@
     },
     "country_code_3": {
       "en": "BDI"
+    },
+    "currency_codes": {
+      "en": "BIF"
     },
     "language_codes": {
       "en": "fr,rn"
@@ -5208,6 +5343,9 @@
     "country_code_3": {
       "en": "KHM"
     },
+    "currency_codes": {
+      "en": "KHR"
+    },
     "language_codes": {
       "en": "km"
     },
@@ -5349,6 +5487,9 @@
     },
     "country_code_3": {
       "en": "CMR"
+    },
+    "currency_codes": {
+      "en": "XAF"
     },
     "language_codes": {
       "en": "fr,en"
@@ -5497,6 +5638,9 @@
     },
     "country_code_3": {
       "en": "CAN"
+    },
+    "currency_codes": {
+      "en": "CAD"
     },
     "language_codes": {
       "en": "en,fr"
@@ -5669,6 +5813,9 @@
     "country_code_3": {
       "en": "CPV"
     },
+    "currency_codes": {
+      "en": "CVE"
+    },
     "language_codes": {
       "en": "pt"
     },
@@ -5812,8 +5959,11 @@
     "country_code_3": {
       "en": "BES"
     },
+    "currency_codes": {
+      "en": "USD"
+    },
     "language_codes": {
-      "en": ""
+      "en": "nl,en"
     },
     "name": {
       "af": "Karibies Nederland",
@@ -5855,6 +6005,9 @@
     },
     "osm_relation": {
       "en": "1216720"
+    },
+    "wikidata": {
+      "en": "Q27561"
     }
   },
   "en:cayman-islands": {
@@ -5864,8 +6017,11 @@
     "country_code_3": {
       "en": "CYM"
     },
+    "currency_codes": {
+      "en": "KYD"
+    },
     "language_codes": {
-      "en": ""
+      "en": "en"
     },
     "name": {
       "af": "Kaaimanseilande",
@@ -5950,6 +6106,9 @@
     },
     "osm_relation": {
       "en": "2185366"
+    },
+    "wikidata": {
+      "en": "Q5785"
     }
   },
   "en:central-african-republic": {
@@ -5958,6 +6117,9 @@
     },
     "country_code_3": {
       "en": "CAF"
+    },
+    "currency_codes": {
+      "en": "XAF"
     },
     "language_codes": {
       "en": "fr,sg"
@@ -6098,6 +6260,9 @@
     },
     "country_code_3": {
       "en": "TCD"
+    },
+    "currency_codes": {
+      "en": "XAF"
     },
     "language_codes": {
       "en": "ar,fr"
@@ -6244,6 +6409,9 @@
     },
     "country_code_3": {
       "en": "CHL"
+    },
+    "currency_codes": {
+      "en": "CLP"
     },
     "language_codes": {
       "en": "es"
@@ -6414,6 +6582,9 @@
     "country_code_3": {
       "en": "CHN"
     },
+    "currency_codes": {
+      "en": "CNY"
+    },
     "language_codes": {
       "en": "zh"
     },
@@ -6575,8 +6746,11 @@
     "country_code_3": {
       "en": "CXR"
     },
+    "currency_codes": {
+      "en": "AUD"
+    },
     "language_codes": {
-      "en": ""
+      "en": "en"
     },
     "name": {
       "af": "Kerseiland",
@@ -6658,6 +6832,9 @@
     },
     "osm_relation": {
       "en": "2177207"
+    },
+    "wikidata": {
+      "en": "Q31063"
     }
   },
   "en:cocos-keeling-islands": {
@@ -6667,8 +6844,11 @@
     "country_code_3": {
       "en": "CCK"
     },
+    "currency_codes": {
+      "en": "AUD"
+    },
     "language_codes": {
-      "en": ""
+      "en": "en"
     },
     "name": {
       "af": "Kokoseilande",
@@ -6749,6 +6929,9 @@
     },
     "osm_relation": {
       "en": "82636"
+    },
+    "wikidata": {
+      "en": "Q36004"
     }
   },
   "en:colombia": {
@@ -6757,6 +6940,9 @@
     },
     "country_code_3": {
       "en": "COL"
+    },
+    "currency_codes": {
+      "en": "COP"
     },
     "language_codes": {
       "en": "es"
@@ -6904,6 +7090,9 @@
     "country_code_3": {
       "en": "COM"
     },
+    "currency_codes": {
+      "en": "KMF"
+    },
     "language_codes": {
       "en": "ar,fr"
     },
@@ -7042,8 +7231,11 @@
     "country_code_3": {
       "en": "COK"
     },
+    "currency_codes": {
+      "en": "NZD"
+    },
     "language_codes": {
-      "en": ""
+      "en": "en"
     },
     "name": {
       "af": "Cookeilande",
@@ -7128,6 +7320,9 @@
     },
     "osm_relation": {
       "en": "2184233"
+    },
+    "wikidata": {
+      "en": "Q26988"
     }
   },
   "en:costa-rica": {
@@ -7136,6 +7331,9 @@
     },
     "country_code_3": {
       "en": "CRI"
+    },
+    "currency_codes": {
+      "en": "CRC"
     },
     "language_codes": {
       "en": "es"
@@ -7277,6 +7475,9 @@
     "country_code_3": {
       "en": "CIV"
     },
+    "currency_codes": {
+      "en": "XOF"
+    },
     "language_codes": {
       "en": "fr"
     },
@@ -7411,6 +7612,9 @@
     },
     "osm_relation": {
       "en": "192779"
+    },
+    "wikidata": {
+      "en": "Q1008"
     }
   },
   "en:croatia": {
@@ -7419,6 +7623,9 @@
     },
     "country_code_3": {
       "en": "HRV"
+    },
+    "currency_codes": {
+      "en": "EUR"
     },
     "ecobalyse_is_part_of_eu": {
       "en": "yes"
@@ -7580,6 +7787,9 @@
     "country_code_3": {
       "en": "CUB"
     },
+    "currency_codes": {
+      "en": "CUP"
+    },
     "language_codes": {
       "en": "es"
     },
@@ -7712,6 +7922,9 @@
     },
     "osm_relation": {
       "en": "307833"
+    },
+    "wikidata": {
+      "en": "Q241"
     }
   },
   "en:curacao": {
@@ -7720,6 +7933,9 @@
     },
     "country_code_3": {
       "en": "CUW"
+    },
+    "currency_codes": {
+      "en": "XCG"
     },
     "language_codes": {
       "en": "en,nl,pap"
@@ -7797,6 +8013,9 @@
     },
     "osm_relation": {
       "en": "1216719"
+    },
+    "wikidata": {
+      "en": "Q25279"
     }
   },
   "en:cyprus": {
@@ -7805,6 +8024,9 @@
     },
     "country_code_3": {
       "en": "CYP"
+    },
+    "currency_codes": {
+      "en": "EUR"
     },
     "ecobalyse_is_part_of_eu": {
       "en": "yes"
@@ -7944,6 +8166,9 @@
     },
     "regional_entity": {
       "en": "european-union"
+    },
+    "wikidata": {
+      "en": "Q229"
     }
   },
   "en:czech-republic": {
@@ -7952,6 +8177,9 @@
     },
     "country_code_3": {
       "en": "CZE"
+    },
+    "currency_codes": {
+      "en": "CZK"
     },
     "ecobalyse_is_part_of_eu": {
       "en": "yes"
@@ -8101,6 +8329,9 @@
     },
     "regional_entity": {
       "en": "european-union"
+    },
+    "wikidata": {
+      "en": "Q213"
     }
   },
   "en:democratic-republic-of-the-congo": {
@@ -8109,6 +8340,9 @@
     },
     "country_code_3": {
       "en": "COD"
+    },
+    "currency_codes": {
+      "en": "CDF"
     },
     "language_codes": {
       "en": "fr"
@@ -8236,6 +8470,9 @@
     },
     "osm_relation": {
       "en": "192795"
+    },
+    "wikidata": {
+      "en": "Q974"
     }
   },
   "en:denmark": {
@@ -8244,6 +8481,9 @@
     },
     "country_code_3": {
       "en": "DNK"
+    },
+    "currency_codes": {
+      "en": "DKK"
     },
     "ecobalyse_is_part_of_eu": {
       "en": "yes"
@@ -8396,6 +8636,9 @@
     },
     "regional_entity": {
       "en": "european-union"
+    },
+    "wikidata": {
+      "en": "Q35"
     }
   },
   "en:djibouti": {
@@ -8404,6 +8647,9 @@
     },
     "country_code_3": {
       "en": "DJI"
+    },
+    "currency_codes": {
+      "en": "DJF"
     },
     "language_codes": {
       "en": "ar,fr"
@@ -8535,6 +8781,9 @@
     },
     "osm_relation": {
       "en": "192801"
+    },
+    "wikidata": {
+      "en": "Q977"
     }
   },
   "en:dominica": {
@@ -8543,6 +8792,9 @@
     },
     "country_code_3": {
       "en": "DMA"
+    },
+    "currency_codes": {
+      "en": "XCD"
     },
     "language_codes": {
       "en": "en"
@@ -8660,6 +8912,9 @@
     },
     "osm_relation": {
       "en": "307823"
+    },
+    "wikidata": {
+      "en": "Q784"
     }
   },
   "en:dominican-republic": {
@@ -8668,6 +8923,9 @@
     },
     "country_code_3": {
       "en": "DOM"
+    },
+    "currency_codes": {
+      "en": "DOP"
     },
     "language_codes": {
       "en": "es"
@@ -8788,6 +9046,9 @@
     },
     "osm_relation": {
       "en": "307828"
+    },
+    "wikidata": {
+      "en": "Q786"
     }
   },
   "en:east-germany": {
@@ -8882,6 +9143,9 @@
     },
     "country_code_3": {
       "en": "ECU"
+    },
+    "currency_codes": {
+      "en": "USD"
     },
     "language_codes": {
       "en": "es"
@@ -9012,6 +9276,9 @@
     },
     "osm_relation": {
       "en": "108089"
+    },
+    "wikidata": {
+      "en": "Q736"
     }
   },
   "en:egypt": {
@@ -9020,6 +9287,9 @@
     },
     "country_code_3": {
       "en": "EGY"
+    },
+    "currency_codes": {
+      "en": "EGP"
     },
     "language_codes": {
       "en": "ar"
@@ -9167,6 +9437,9 @@
     },
     "osm_relation": {
       "en": "1473947"
+    },
+    "wikidata": {
+      "en": "Q79"
     }
   },
   "en:el-salvador": {
@@ -9175,6 +9448,9 @@
     },
     "country_code_3": {
       "en": "SLV"
+    },
+    "currency_codes": {
+      "en": "USD"
     },
     "language_codes": {
       "en": "es"
@@ -9300,6 +9576,9 @@
     },
     "osm_relation": {
       "en": "1520612"
+    },
+    "wikidata": {
+      "en": "Q792"
     }
   },
   "en:equatorial-guinea": {
@@ -9308,6 +9587,9 @@
     },
     "country_code_3": {
       "en": "GNQ"
+    },
+    "currency_codes": {
+      "en": "XAF"
     },
     "language_codes": {
       "en": "es,fr,pt"
@@ -9433,6 +9715,9 @@
     },
     "osm_relation": {
       "en": "192791"
+    },
+    "wikidata": {
+      "en": "Q983"
     }
   },
   "en:eritrea": {
@@ -9441,6 +9726,9 @@
     },
     "country_code_3": {
       "en": "ERI"
+    },
+    "currency_codes": {
+      "en": "ERN"
     },
     "language_codes": {
       "en": "ar,en,ti"
@@ -9577,6 +9865,9 @@
     },
     "osm_relation": {
       "en": "296961"
+    },
+    "wikidata": {
+      "en": "Q986"
     }
   },
   "en:estonia": {
@@ -9585,6 +9876,9 @@
     },
     "country_code_3": {
       "en": "EST"
+    },
+    "currency_codes": {
+      "en": "EUR"
     },
     "ecobalyse_is_part_of_eu": {
       "en": "yes"
@@ -9734,6 +10028,9 @@
     },
     "regional_entity": {
       "en": "european-union"
+    },
+    "wikidata": {
+      "en": "Q191"
     }
   },
   "en:ethiopia": {
@@ -9742,6 +10039,9 @@
     },
     "country_code_3": {
       "en": "ETH"
+    },
+    "currency_codes": {
+      "en": "ETB"
     },
     "language_codes": {
       "en": "am"
@@ -9888,6 +10188,9 @@
     },
     "osm_relation": {
       "en": "192800"
+    },
+    "wikidata": {
+      "en": "Q115"
     }
   },
   "en:european-union": {
@@ -10019,6 +10322,9 @@
     "country_code_3": {
       "en": "FLK"
     },
+    "currency_codes": {
+      "en": "FKP"
+    },
     "language_codes": {
       "en": "en"
     },
@@ -10118,6 +10424,9 @@
     },
     "osm_relation": {
       "en": "2185374"
+    },
+    "wikidata": {
+      "en": "Q9648"
     }
   },
   "en:faroe-islands": {
@@ -10127,8 +10436,11 @@
     "country_code_3": {
       "en": "FRO"
     },
+    "currency_codes": {
+      "en": "DKK"
+    },
     "language_codes": {
-      "en": ""
+      "en": "fo,da"
     },
     "name": {
       "af": "Faroëreilande",
@@ -10232,6 +10544,9 @@
     },
     "osm_relation": {
       "en": "52939"
+    },
+    "wikidata": {
+      "en": "Q4628"
     }
   },
   "en:federated-states-of-micronesia": {
@@ -10241,8 +10556,11 @@
     "country_code_3": {
       "en": "FSM"
     },
+    "currency_codes": {
+      "en": "USD"
+    },
     "language_codes": {
-      "en": ""
+      "en": "en"
     },
     "name": {
       "af": "Mikronesië",
@@ -10355,6 +10673,9 @@
     },
     "osm_relation": {
       "en": "571802"
+    },
+    "wikidata": {
+      "en": "Q702"
     }
   },
   "en:fiji": {
@@ -10363,6 +10684,9 @@
     },
     "country_code_3": {
       "en": "FJI"
+    },
+    "currency_codes": {
+      "en": "FJD"
     },
     "language_codes": {
       "en": "en,fj"
@@ -10490,6 +10814,9 @@
     },
     "osm_relation": {
       "en": "571747"
+    },
+    "wikidata": {
+      "en": "Q712"
     }
   },
   "en:finland": {
@@ -10498,6 +10825,9 @@
     },
     "country_code_3": {
       "en": "FIN"
+    },
+    "currency_codes": {
+      "en": "EUR"
     },
     "ecobalyse_is_part_of_eu": {
       "en": "yes"
@@ -10653,6 +10983,9 @@
     },
     "regional_entity": {
       "en": "european-union"
+    },
+    "wikidata": {
+      "en": "Q33"
     }
   },
   "en:france": {
@@ -10661,6 +10994,9 @@
     },
     "country_code_3": {
       "en": "FRA"
+    },
+    "currency_codes": {
+      "en": "EUR"
     },
     "ecobalyse_is_part_of_eu": {
       "en": "yes"
@@ -10821,6 +11157,9 @@
     },
     "regional_entity": {
       "en": "european-union"
+    },
+    "wikidata": {
+      "en": "Q142"
     }
   },
   "en:french-guiana": {
@@ -10829,6 +11168,9 @@
     },
     "country_code_3": {
       "en": "GUF"
+    },
+    "currency_codes": {
+      "en": "EUR"
     },
     "language_codes": {
       "en": "fr"
@@ -10926,6 +11268,12 @@
       "yi": "פראנצויזישע גויאנע",
       "yo": "Gùyánà Fránsì",
       "zh": "法屬圭亞那"
+    },
+    "osm_relation": {
+      "en": "2502058"
+    },
+    "wikidata": {
+      "en": "Q3769"
     }
   },
   "en:french-polynesia": {
@@ -10934,6 +11282,9 @@
     },
     "country_code_3": {
       "en": "PYF"
+    },
+    "currency_codes": {
+      "en": "XPF"
     },
     "language_codes": {
       "en": "fr"
@@ -11023,6 +11374,12 @@
       "wo": "Polineesi gu Faraas",
       "yo": "Polinésíà Fránsì",
       "zh": "法屬玻里尼西亞"
+    },
+    "osm_relation": {
+      "en": "3412620"
+    },
+    "wikidata": {
+      "en": "Q30971"
     }
   },
   "en:french-southern-and-antarctic-lands": {
@@ -11031,6 +11388,9 @@
     },
     "country_code_3": {
       "en": "ATF"
+    },
+    "currency_codes": {
+      "en": "EUR"
     },
     "language_codes": {
       "en": "fr"
@@ -11090,6 +11450,12 @@
       "vi": "Vùng đất phía Nam và châu Nam Cực thuộc Pháp",
       "yo": "Àwọn Agbègbè Apágúúsù àti Antárktìkì Fránsì",
       "zh": "法属南部领地"
+    },
+    "osm_relation": {
+      "en": "2186658"
+    },
+    "wikidata": {
+      "en": "Q129003"
     }
   },
   "en:gabon": {
@@ -11098,6 +11464,9 @@
     },
     "country_code_3": {
       "en": "GAB"
+    },
+    "currency_codes": {
+      "en": "XAF"
     },
     "language_codes": {
       "en": "fr"
@@ -11235,6 +11604,9 @@
     },
     "osm_relation": {
       "en": "192793"
+    },
+    "wikidata": {
+      "en": "Q1000"
     }
   },
   "en:galmudug": {
@@ -11269,6 +11641,9 @@
     },
     "country_code_3": {
       "en": "GMB"
+    },
+    "currency_codes": {
+      "en": "GMD"
     },
     "language_codes": {
       "en": "en"
@@ -11406,6 +11781,9 @@
     },
     "osm_relation": {
       "en": "192774"
+    },
+    "wikidata": {
+      "en": "Q1005"
     }
   },
   "en:georgia": {
@@ -11414,6 +11792,9 @@
     },
     "country_code_3": {
       "en": "GEO"
+    },
+    "currency_codes": {
+      "en": "GEL"
     },
     "language_codes": {
       "en": "ka"
@@ -11550,6 +11931,9 @@
     },
     "osm_relation": {
       "en": "28699"
+    },
+    "wikidata": {
+      "en": "Q230"
     }
   },
   "en:germany": {
@@ -11558,6 +11942,9 @@
     },
     "country_code_3": {
       "en": "DEU"
+    },
+    "currency_codes": {
+      "en": "EUR"
     },
     "ecobalyse_is_part_of_eu": {
       "en": "yes"
@@ -11726,6 +12113,9 @@
     },
     "regional_entity": {
       "en": "european-union"
+    },
+    "wikidata": {
+      "en": "Q183"
     }
   },
   "en:ghana": {
@@ -11734,6 +12124,9 @@
     },
     "country_code_3": {
       "en": "GHA"
+    },
+    "currency_codes": {
+      "en": "GHS"
     },
     "language_codes": {
       "en": "en"
@@ -11876,6 +12269,9 @@
     },
     "osm_relation": {
       "en": "192781"
+    },
+    "wikidata": {
+      "en": "Q117"
     }
   },
   "en:gibraltar": {
@@ -11884,6 +12280,9 @@
     },
     "country_code_3": {
       "en": "GIB"
+    },
+    "currency_codes": {
+      "en": "GIP"
     },
     "language_codes": {
       "en": "en"
@@ -11989,6 +12388,9 @@
     },
     "osm_relation": {
       "en": "1278736"
+    },
+    "wikidata": {
+      "en": "Q1410"
     }
   },
   "en:greece": {
@@ -11997,6 +12399,9 @@
     },
     "country_code_3": {
       "en": "GRC"
+    },
+    "currency_codes": {
+      "en": "EUR"
     },
     "ecobalyse_is_part_of_eu": {
       "en": "yes"
@@ -12150,6 +12555,9 @@
     },
     "regional_entity": {
       "en": "european-union"
+    },
+    "wikidata": {
+      "en": "Q41"
     }
   },
   "en:greenland": {
@@ -12158,6 +12566,9 @@
     },
     "country_code_3": {
       "en": "GRL"
+    },
+    "currency_codes": {
+      "en": "DKK"
     },
     "language_codes": {
       "en": "kl"
@@ -12276,6 +12687,9 @@
     },
     "osm_relation": {
       "en": "2184073"
+    },
+    "wikidata": {
+      "en": "Q223"
     }
   },
   "en:grenada": {
@@ -12284,6 +12698,9 @@
     },
     "country_code_3": {
       "en": "GRD"
+    },
+    "currency_codes": {
+      "en": "XCD"
     },
     "language_codes": {
       "en": "en"
@@ -12403,6 +12820,9 @@
     },
     "osm_relation": {
       "en": "550727"
+    },
+    "wikidata": {
+      "en": "Q769"
     }
   },
   "en:guadeloupe": {
@@ -12411,6 +12831,9 @@
     },
     "country_code_3": {
       "en": "GLP"
+    },
+    "currency_codes": {
+      "en": "EUR"
     },
     "language_codes": {
       "en": "fr"
@@ -12502,6 +12925,12 @@
       "wo": "Guwaadalup",
       "yo": "Guadeloupe",
       "zh": "瓜德罗普"
+    },
+    "osm_relation": {
+      "en": "1401835"
+    },
+    "wikidata": {
+      "en": "Q17012"
     }
   },
   "en:guam": {
@@ -12510,6 +12939,9 @@
     },
     "country_code_3": {
       "en": "GUM"
+    },
+    "currency_codes": {
+      "en": "USD"
     },
     "language_codes": {
       "en": "en,ch"
@@ -12604,6 +13036,12 @@
       "wo": "Guam",
       "yo": "Guam",
       "zh": "關島"
+    },
+    "osm_relation": {
+      "en": "306001"
+    },
+    "wikidata": {
+      "en": "Q16635"
     }
   },
   "en:guatemala": {
@@ -12612,6 +13050,9 @@
     },
     "country_code_3": {
       "en": "GTM"
+    },
+    "currency_codes": {
+      "en": "GTQ"
     },
     "language_codes": {
       "en": "es"
@@ -12739,6 +13180,9 @@
     },
     "osm_relation": {
       "en": "1521463"
+    },
+    "wikidata": {
+      "en": "Q774"
     }
   },
   "en:guernsey": {
@@ -12748,8 +13192,11 @@
     "country_code_3": {
       "en": "GGY"
     },
+    "currency_codes": {
+      "en": "GBP"
+    },
     "language_codes": {
-      "en": ""
+      "en": "en,fr"
     },
     "name": {
       "af": "Guernsey",
@@ -12838,6 +13285,9 @@
     },
     "osm_relation": {
       "en": "6571872"
+    },
+    "wikidata": {
+      "en": "Q25230"
     }
   },
   "en:guinea": {
@@ -12846,6 +13296,9 @@
     },
     "country_code_3": {
       "en": "GIN"
+    },
+    "currency_codes": {
+      "en": "GNF"
     },
     "language_codes": {
       "en": "fr"
@@ -12980,6 +13433,9 @@
     },
     "osm_relation": {
       "en": "192778"
+    },
+    "wikidata": {
+      "en": "Q1006"
     }
   },
   "en:guinea-bissau": {
@@ -12988,6 +13444,9 @@
     },
     "country_code_3": {
       "en": "GNB"
+    },
+    "currency_codes": {
+      "en": "XOF"
     },
     "language_codes": {
       "en": "pt"
@@ -13119,6 +13578,9 @@
     },
     "osm_relation": {
       "en": "192776"
+    },
+    "wikidata": {
+      "en": "Q1007"
     }
   },
   "en:guyana": {
@@ -13127,6 +13589,9 @@
     },
     "country_code_3": {
       "en": "GUY"
+    },
+    "currency_codes": {
+      "en": "GYD"
     },
     "language_codes": {
       "en": "en"
@@ -13252,6 +13717,9 @@
     },
     "osm_relation": {
       "en": "287083"
+    },
+    "wikidata": {
+      "en": "Q734"
     }
   },
   "en:haiti": {
@@ -13260,6 +13728,9 @@
     },
     "country_code_3": {
       "en": "HTI"
+    },
+    "currency_codes": {
+      "en": "HTG,USD"
     },
     "language_codes": {
       "en": "fr,ht"
@@ -13387,6 +13858,9 @@
     },
     "osm_relation": {
       "en": "307829"
+    },
+    "wikidata": {
+      "en": "Q790"
     }
   },
   "en:heard-island-and-mcdonald-islands": {
@@ -13395,6 +13869,9 @@
     },
     "country_code_3": {
       "en": "HMD"
+    },
+    "currency_codes": {
+      "en": "AUD"
     },
     "language_codes": {
       "en": ""
@@ -13455,6 +13932,12 @@
       "wo": "Heard Island and McDonald Islands",
       "yo": "Erékùṣù Heard àti Àwọn Erékùṣù McDonald",
       "zh": "赫德島和麥克唐納群島"
+    },
+    "osm_relation": {
+      "en": "2177227"
+    },
+    "wikidata": {
+      "en": "Q131198"
     }
   },
   "en:honduras": {
@@ -13463,6 +13946,9 @@
     },
     "country_code_3": {
       "en": "HND"
+    },
+    "currency_codes": {
+      "en": "HNL"
     },
     "language_codes": {
       "en": "es"
@@ -13593,6 +14079,9 @@
     },
     "osm_relation": {
       "en": "287670"
+    },
+    "wikidata": {
+      "en": "Q783"
     }
   },
   "en:hong-kong": {
@@ -13601,6 +14090,9 @@
     },
     "country_code_3": {
       "en": "HKG"
+    },
+    "currency_codes": {
+      "en": "HKD"
     },
     "language_codes": {
       "en": "zh,en"
@@ -13719,6 +14211,12 @@
       "yo": "Họ́ng Kọng",
       "za": "Yanghgangj",
       "zh": "香港"
+    },
+    "osm_relation": {
+      "en": "913110"
+    },
+    "wikidata": {
+      "en": "Q8646"
     }
   },
   "en:hungary": {
@@ -13727,6 +14225,9 @@
     },
     "country_code_3": {
       "en": "HUN"
+    },
+    "currency_codes": {
+      "en": "HUF"
     },
     "ecobalyse_is_part_of_eu": {
       "en": "yes"
@@ -13876,6 +14377,9 @@
     },
     "regional_entity": {
       "en": "european-union"
+    },
+    "wikidata": {
+      "en": "Q28"
     }
   },
   "en:iceland": {
@@ -13884,6 +14388,9 @@
     },
     "country_code_3": {
       "en": "ISL"
+    },
+    "currency_codes": {
+      "en": "ISK"
     },
     "language_codes": {
       "en": "is"
@@ -14033,6 +14540,9 @@
     },
     "osm_relation": {
       "en": "299133"
+    },
+    "wikidata": {
+      "en": "Q189"
     }
   },
   "en:india": {
@@ -14041,6 +14551,9 @@
     },
     "country_code_3": {
       "en": "IND"
+    },
+    "currency_codes": {
+      "en": "INR"
     },
     "language_codes": {
       "en": "en,hi"
@@ -14199,6 +14712,9 @@
     },
     "osm_relation": {
       "en": "304716"
+    },
+    "wikidata": {
+      "en": "Q668"
     }
   },
   "en:indonesia": {
@@ -14207,6 +14723,9 @@
     },
     "country_code_3": {
       "en": "IDN"
+    },
+    "currency_codes": {
+      "en": "IDR"
     },
     "language_codes": {
       "en": "id"
@@ -14354,6 +14873,9 @@
     },
     "osm_relation": {
       "en": "304751"
+    },
+    "wikidata": {
+      "en": "Q252"
     }
   },
   "en:iran": {
@@ -14362,6 +14884,9 @@
     },
     "country_code_3": {
       "en": "IRN"
+    },
+    "currency_codes": {
+      "en": "IRR"
     },
     "language_codes": {
       "en": "fa"
@@ -14504,6 +15029,9 @@
     },
     "osm_relation": {
       "en": "304938"
+    },
+    "wikidata": {
+      "en": "Q794"
     }
   },
   "en:iraq": {
@@ -14512,6 +15040,9 @@
     },
     "country_code_3": {
       "en": "IRQ"
+    },
+    "currency_codes": {
+      "en": "IQD"
     },
     "language_codes": {
       "en": "ar,ku"
@@ -14649,6 +15180,9 @@
     },
     "osm_relation": {
       "en": "304934"
+    },
+    "wikidata": {
+      "en": "Q796"
     }
   },
   "en:iraqi-kurdistan": {
@@ -14704,6 +15238,9 @@
     },
     "country_code_3": {
       "en": "IRL"
+    },
+    "currency_codes": {
+      "en": "EUR"
     },
     "ecobalyse_is_part_of_eu": {
       "en": "yes"
@@ -14846,6 +15383,9 @@
     },
     "regional_entity": {
       "en": "european-union"
+    },
+    "wikidata": {
+      "en": "Q27"
     }
   },
   "en:isle-of-man": {
@@ -14854,6 +15394,9 @@
     },
     "country_code_3": {
       "en": "IMN"
+    },
+    "currency_codes": {
+      "en": "GBP"
     },
     "language_codes": {
       "en": "gv,en"
@@ -14948,6 +15491,9 @@
     },
     "osm_relation": {
       "en": "62269"
+    },
+    "wikidata": {
+      "en": "Q9676"
     }
   },
   "en:israel": {
@@ -14956,6 +15502,9 @@
     },
     "country_code_3": {
       "en": "ISR"
+    },
+    "currency_codes": {
+      "en": "ILS"
     },
     "language_codes": {
       "en": "he,ar,ru,en"
@@ -15098,6 +15647,9 @@
     },
     "osm_relation": {
       "en": "1473946"
+    },
+    "wikidata": {
+      "en": "Q801"
     }
   },
   "en:italy": {
@@ -15106,6 +15658,9 @@
     },
     "country_code_3": {
       "en": "ITA"
+    },
+    "currency_codes": {
+      "en": "EUR"
     },
     "ecobalyse_is_part_of_eu": {
       "en": "yes"
@@ -15269,6 +15824,9 @@
     },
     "regional_entity": {
       "en": "european-union"
+    },
+    "wikidata": {
+      "en": "Q38"
     }
   },
   "en:jamaica": {
@@ -15277,6 +15835,9 @@
     },
     "country_code_3": {
       "en": "JAM"
+    },
+    "currency_codes": {
+      "en": "JMD"
     },
     "language_codes": {
       "en": "en"
@@ -15404,6 +15965,9 @@
     },
     "osm_relation": {
       "en": "555017"
+    },
+    "wikidata": {
+      "en": "Q766"
     }
   },
   "en:jan-mayen": {
@@ -15486,6 +16050,9 @@
     },
     "country_code_3": {
       "en": "JPN"
+    },
+    "currency_codes": {
+      "en": "JPY"
     },
     "language_codes": {
       "en": "ja"
@@ -15638,6 +16205,9 @@
     },
     "osm_relation": {
       "en": "382313"
+    },
+    "wikidata": {
+      "en": "Q17"
     }
   },
   "en:jersey": {
@@ -15646,6 +16216,9 @@
     },
     "country_code_3": {
       "en": "JEY"
+    },
+    "currency_codes": {
+      "en": "GBP"
     },
     "language_codes": {
       "en": "en,fr"
@@ -15734,6 +16307,9 @@
     },
     "osm_relation": {
       "en": "1711283"
+    },
+    "wikidata": {
+      "en": "Q785"
     }
   },
   "en:jordan": {
@@ -15742,6 +16318,9 @@
     },
     "country_code_3": {
       "en": "JOR"
+    },
+    "currency_codes": {
+      "en": "JOD"
     },
     "language_codes": {
       "en": "ar"
@@ -15869,6 +16448,9 @@
     },
     "osm_relation": {
       "en": "184818"
+    },
+    "wikidata": {
+      "en": "Q810"
     }
   },
   "en:kazakhstan": {
@@ -15877,6 +16459,9 @@
     },
     "country_code_3": {
       "en": "KAZ"
+    },
+    "currency_codes": {
+      "en": "KZT"
     },
     "language_codes": {
       "en": "ru,kk"
@@ -16017,6 +16602,9 @@
     },
     "osm_relation": {
       "en": "214665"
+    },
+    "wikidata": {
+      "en": "Q232"
     }
   },
   "en:kenya": {
@@ -16025,6 +16613,9 @@
     },
     "country_code_3": {
       "en": "KEN"
+    },
+    "currency_codes": {
+      "en": "KES"
     },
     "language_codes": {
       "en": "en,sw"
@@ -16165,6 +16756,9 @@
     },
     "osm_relation": {
       "en": "192798"
+    },
+    "wikidata": {
+      "en": "Q114"
     }
   },
   "en:kiribati": {
@@ -16173,6 +16767,9 @@
     },
     "country_code_3": {
       "en": "KIR"
+    },
+    "currency_codes": {
+      "en": "AUD"
     },
     "language_codes": {
       "en": "en"
@@ -16289,11 +16886,17 @@
     },
     "osm_relation": {
       "en": "571178"
+    },
+    "wikidata": {
+      "en": "Q710"
     }
   },
   "en:kosovo": {
     "country_code_2": {
       "en": "XK"
+    },
+    "currency_codes": {
+      "en": "EUR"
     },
     "language_codes": {
       "en": "sq,sr,bs,tr"
@@ -16305,6 +16908,9 @@
     },
     "osm_relation": {
       "en": "2088990"
+    },
+    "wikidata": {
+      "en": "Q1246"
     }
   },
   "en:kuwait": {
@@ -16313,6 +16919,9 @@
     },
     "country_code_3": {
       "en": "KWT"
+    },
+    "currency_codes": {
+      "en": "KWD"
     },
     "language_codes": {
       "en": "ar"
@@ -16440,6 +17049,9 @@
     },
     "osm_relation": {
       "en": "305099"
+    },
+    "wikidata": {
+      "en": "Q817"
     }
   },
   "en:kyrgyzstan": {
@@ -16448,6 +17060,9 @@
     },
     "country_code_3": {
       "en": "KGZ"
+    },
+    "currency_codes": {
+      "en": "KGS"
     },
     "language_codes": {
       "en": "ru,ky"
@@ -16575,6 +17190,9 @@
     },
     "osm_relation": {
       "en": "178009"
+    },
+    "wikidata": {
+      "en": "Q813"
     }
   },
   "en:laos": {
@@ -16583,6 +17201,9 @@
     },
     "country_code_3": {
       "en": "LAO"
+    },
+    "currency_codes": {
+      "en": "LAK"
     },
     "language_codes": {
       "en": "lo"
@@ -16713,6 +17334,9 @@
     },
     "osm_relation": {
       "en": "49903"
+    },
+    "wikidata": {
+      "en": "Q819"
     }
   },
   "en:latvia": {
@@ -16721,6 +17345,9 @@
     },
     "country_code_3": {
       "en": "LVA"
+    },
+    "currency_codes": {
+      "en": "EUR"
     },
     "ecobalyse_is_part_of_eu": {
       "en": "yes"
@@ -16867,6 +17494,9 @@
     },
     "regional_entity": {
       "en": "european-union"
+    },
+    "wikidata": {
+      "en": "Q211"
     }
   },
   "en:lebanon": {
@@ -16875,6 +17505,9 @@
     },
     "country_code_3": {
       "en": "LBN"
+    },
+    "currency_codes": {
+      "en": "LBP"
     },
     "language_codes": {
       "en": "ar"
@@ -17004,6 +17637,9 @@
     },
     "osm_relation": {
       "en": "184843"
+    },
+    "wikidata": {
+      "en": "Q822"
     }
   },
   "en:lesotho": {
@@ -17012,6 +17648,9 @@
     },
     "country_code_3": {
       "en": "LSO"
+    },
+    "currency_codes": {
+      "en": "LSL,ZAR"
     },
     "language_codes": {
       "en": "en,st"
@@ -17142,6 +17781,9 @@
     },
     "osm_relation": {
       "en": "2093234"
+    },
+    "wikidata": {
+      "en": "Q1013"
     }
   },
   "en:liberia": {
@@ -17150,6 +17792,9 @@
     },
     "country_code_3": {
       "en": "LBR"
+    },
+    "currency_codes": {
+      "en": "LRD"
     },
     "language_codes": {
       "en": "en"
@@ -17280,6 +17925,9 @@
     },
     "osm_relation": {
       "en": "192780"
+    },
+    "wikidata": {
+      "en": "Q1014"
     }
   },
   "en:libya": {
@@ -17288,6 +17936,9 @@
     },
     "country_code_3": {
       "en": "LBY"
+    },
+    "currency_codes": {
+      "en": "LYD"
     },
     "language_codes": {
       "en": "ar"
@@ -17427,6 +18078,9 @@
     },
     "osm_relation": {
       "en": "192758"
+    },
+    "wikidata": {
+      "en": "Q1016"
     }
   },
   "en:liechtenstein": {
@@ -17435,6 +18089,9 @@
     },
     "country_code_3": {
       "en": "LIE"
+    },
+    "currency_codes": {
+      "en": "CHF"
     },
     "language_codes": {
       "en": "de"
@@ -17568,6 +18225,9 @@
     },
     "osm_relation": {
       "en": "1155955"
+    },
+    "wikidata": {
+      "en": "Q347"
     }
   },
   "en:lithuania": {
@@ -17576,6 +18236,9 @@
     },
     "country_code_3": {
       "en": "LTU"
+    },
+    "currency_codes": {
+      "en": "EUR"
     },
     "ecobalyse_is_part_of_eu": {
       "en": "yes"
@@ -17737,6 +18400,9 @@
     },
     "regional_entity": {
       "en": "european-union"
+    },
+    "wikidata": {
+      "en": "Q37"
     }
   },
   "en:luxembourg": {
@@ -17745,6 +18411,9 @@
     },
     "country_code_3": {
       "en": "LUX"
+    },
+    "currency_codes": {
+      "en": "EUR"
     },
     "ecobalyse_is_part_of_eu": {
       "en": "yes"
@@ -17887,6 +18556,9 @@
     },
     "regional_entity": {
       "en": "european-union"
+    },
+    "wikidata": {
+      "en": "Q32"
     }
   },
   "en:macau": {
@@ -17895,6 +18567,9 @@
     },
     "country_code_3": {
       "en": "MAC"
+    },
+    "currency_codes": {
+      "en": "MOP"
     },
     "language_codes": {
       "en": "pt,zh"
@@ -17997,6 +18672,12 @@
       "yo": "Màkáù",
       "za": "Aumwnz",
       "zh": "澳门"
+    },
+    "osm_relation": {
+      "en": "1867188"
+    },
+    "wikidata": {
+      "en": "Q14773"
     }
   },
   "en:madagascar": {
@@ -18005,6 +18686,9 @@
     },
     "country_code_3": {
       "en": "MDG"
+    },
+    "currency_codes": {
+      "en": "MGA"
     },
     "language_codes": {
       "en": "fr,mg"
@@ -18147,6 +18831,9 @@
     },
     "osm_relation": {
       "en": "447325"
+    },
+    "wikidata": {
+      "en": "Q1019"
     }
   },
   "en:malawi": {
@@ -18155,6 +18842,9 @@
     },
     "country_code_3": {
       "en": "MWI"
+    },
+    "currency_codes": {
+      "en": "MWK"
     },
     "language_codes": {
       "en": "en,ny"
@@ -18285,6 +18975,9 @@
     },
     "osm_relation": {
       "en": "195290"
+    },
+    "wikidata": {
+      "en": "Q1020"
     }
   },
   "en:malaysia": {
@@ -18293,6 +18986,9 @@
     },
     "country_code_3": {
       "en": "MYS"
+    },
+    "currency_codes": {
+      "en": "MYR"
     },
     "language_codes": {
       "en": "ms"
@@ -18425,6 +19121,9 @@
     },
     "osm_relation": {
       "en": "2108121"
+    },
+    "wikidata": {
+      "en": "Q833"
     }
   },
   "en:maldives": {
@@ -18433,6 +19132,9 @@
     },
     "country_code_3": {
       "en": "MDV"
+    },
+    "currency_codes": {
+      "en": "MVR"
     },
     "language_codes": {
       "en": "dv"
@@ -18556,6 +19258,9 @@
     },
     "osm_relation": {
       "en": "536773"
+    },
+    "wikidata": {
+      "en": "Q826"
     }
   },
   "en:mali": {
@@ -18564,6 +19269,9 @@
     },
     "country_code_3": {
       "en": "MLI"
+    },
+    "currency_codes": {
+      "en": "XOF"
     },
     "language_codes": {
       "en": "fr"
@@ -18698,6 +19406,9 @@
     },
     "osm_relation": {
       "en": "192785"
+    },
+    "wikidata": {
+      "en": "Q912"
     }
   },
   "en:malta": {
@@ -18706,6 +19417,9 @@
     },
     "country_code_3": {
       "en": "MLT"
+    },
+    "currency_codes": {
+      "en": "EUR"
     },
     "ecobalyse_is_part_of_eu": {
       "en": "yes"
@@ -18851,6 +19565,9 @@
     },
     "regional_entity": {
       "en": "european-union"
+    },
+    "wikidata": {
+      "en": "Q233"
     }
   },
   "en:marshall-islands": {
@@ -18859,6 +19576,9 @@
     },
     "country_code_3": {
       "en": "MHL"
+    },
+    "currency_codes": {
+      "en": "USD"
     },
     "language_codes": {
       "en": "en,mh"
@@ -18971,6 +19691,9 @@
     },
     "osm_relation": {
       "en": "571771"
+    },
+    "wikidata": {
+      "en": "Q709"
     }
   },
   "en:martinique": {
@@ -18979,6 +19702,9 @@
     },
     "country_code_3": {
       "en": "MTQ"
+    },
+    "currency_codes": {
+      "en": "EUR"
     },
     "language_codes": {
       "en": "fr"
@@ -19069,6 +19795,12 @@
       "wo": "Martinik",
       "yo": "Mártíníkì",
       "zh": "馬提尼克"
+    },
+    "osm_relation": {
+      "en": "1891495"
+    },
+    "wikidata": {
+      "en": "Q17054"
     }
   },
   "en:mauritania": {
@@ -19077,6 +19809,9 @@
     },
     "country_code_3": {
       "en": "MRT"
+    },
+    "currency_codes": {
+      "en": "MRU"
     },
     "language_codes": {
       "en": "ar"
@@ -19213,6 +19948,9 @@
     },
     "osm_relation": {
       "en": "192763"
+    },
+    "wikidata": {
+      "en": "Q1025"
     }
   },
   "en:mauritius": {
@@ -19221,6 +19959,9 @@
     },
     "country_code_3": {
       "en": "MUS"
+    },
+    "currency_codes": {
+      "en": "MUR"
     },
     "language_codes": {
       "en": "fr,en"
@@ -19348,6 +20089,9 @@
     },
     "osm_relation": {
       "en": "535828"
+    },
+    "wikidata": {
+      "en": "Q1027"
     }
   },
   "en:mayotte": {
@@ -19356,6 +20100,9 @@
     },
     "country_code_3": {
       "en": "MYT"
+    },
+    "currency_codes": {
+      "en": "EUR"
     },
     "language_codes": {
       "en": "fr"
@@ -19445,6 +20192,12 @@
       "yo": "Mayotte",
       "zh": "马约特",
       "zu": "IMayotte"
+    },
+    "osm_relation": {
+      "en": "1259885"
+    },
+    "wikidata": {
+      "en": "Q17063"
     }
   },
   "en:mexico": {
@@ -19453,6 +20206,9 @@
     },
     "country_code_3": {
       "en": "MEX"
+    },
+    "currency_codes": {
+      "en": "MXN"
     },
     "language_codes": {
       "en": "es"
@@ -19595,6 +20351,9 @@
     },
     "osm_relation": {
       "en": "114686"
+    },
+    "wikidata": {
+      "en": "Q96"
     }
   },
   "en:moldova": {
@@ -19603,6 +20362,9 @@
     },
     "country_code_3": {
       "en": "MDA"
+    },
+    "currency_codes": {
+      "en": "MDL"
     },
     "language_codes": {
       "en": "ro"
@@ -19737,6 +20499,9 @@
     },
     "osm_relation": {
       "en": "58974"
+    },
+    "wikidata": {
+      "en": "Q217"
     }
   },
   "en:monaco": {
@@ -19745,6 +20510,9 @@
     },
     "country_code_3": {
       "en": "MCO"
+    },
+    "currency_codes": {
+      "en": "EUR"
     },
     "language_codes": {
       "en": "fr"
@@ -19877,6 +20645,9 @@
     },
     "osm_relation": {
       "en": "1124039"
+    },
+    "wikidata": {
+      "en": "Q235"
     }
   },
   "en:mongolia": {
@@ -19885,6 +20656,9 @@
     },
     "country_code_3": {
       "en": "MNG"
+    },
+    "currency_codes": {
+      "en": "MNT"
     },
     "language_codes": {
       "en": "mn"
@@ -20023,6 +20797,9 @@
     },
     "osm_relation": {
       "en": "161033"
+    },
+    "wikidata": {
+      "en": "Q711"
     }
   },
   "en:montenegro": {
@@ -20031,6 +20808,9 @@
     },
     "country_code_3": {
       "en": "MNE"
+    },
+    "currency_codes": {
+      "en": "EUR"
     },
     "language_codes": {
       "en": "sr"
@@ -20164,6 +20944,9 @@
     },
     "osm_relation": {
       "en": "53296"
+    },
+    "wikidata": {
+      "en": "Q236"
     }
   },
   "en:montserrat": {
@@ -20172,6 +20955,9 @@
     },
     "country_code_3": {
       "en": "MSR"
+    },
+    "currency_codes": {
+      "en": "XCD"
     },
     "language_codes": {
       "en": "en"
@@ -20258,6 +21044,9 @@
     },
     "osm_relation": {
       "en": "537257"
+    },
+    "wikidata": {
+      "en": "Q13353"
     }
   },
   "en:morocco": {
@@ -20266,6 +21055,9 @@
     },
     "country_code_3": {
       "en": "MAR"
+    },
+    "currency_codes": {
+      "en": "MAD"
     },
     "language_codes": {
       "en": "ar,fr,es"
@@ -20398,6 +21190,9 @@
     },
     "osm_relation": {
       "en": "3630439"
+    },
+    "wikidata": {
+      "en": "Q1028"
     }
   },
   "en:mozambique": {
@@ -20406,6 +21201,9 @@
     },
     "country_code_3": {
       "en": "MOZ"
+    },
+    "currency_codes": {
+      "en": "MZN"
     },
     "language_codes": {
       "en": "pt"
@@ -20538,6 +21336,9 @@
     },
     "osm_relation": {
       "en": "195273"
+    },
+    "wikidata": {
+      "en": "Q1029"
     }
   },
   "en:myanmar": {
@@ -20546,6 +21347,9 @@
     },
     "country_code_3": {
       "en": "MMR"
+    },
+    "currency_codes": {
+      "en": "MMK"
     },
     "language_codes": {
       "en": "my"
@@ -20681,6 +21485,9 @@
     },
     "osm_relation": {
       "en": "50371"
+    },
+    "wikidata": {
+      "en": "Q836"
     }
   },
   "en:nakhchivan-autonomous-republic": {
@@ -20750,6 +21557,9 @@
     },
     "country_code_3": {
       "en": "NAM"
+    },
+    "currency_codes": {
+      "en": "NAD,ZAR"
     },
     "language_codes": {
       "en": "en"
@@ -20884,6 +21694,9 @@
     },
     "osm_relation": {
       "en": "195266"
+    },
+    "wikidata": {
+      "en": "Q1030"
     }
   },
   "en:nauru": {
@@ -20892,6 +21705,9 @@
     },
     "country_code_3": {
       "en": "NRU"
+    },
+    "currency_codes": {
+      "en": "AUD"
     },
     "language_codes": {
       "en": "na"
@@ -21013,6 +21829,9 @@
     },
     "osm_relation": {
       "en": "571804"
+    },
+    "wikidata": {
+      "en": "Q697"
     }
   },
   "en:nepal": {
@@ -21021,6 +21840,9 @@
     },
     "country_code_3": {
       "en": "NPL"
+    },
+    "currency_codes": {
+      "en": "NPR"
     },
     "language_codes": {
       "en": "ne"
@@ -21158,6 +21980,9 @@
     },
     "osm_relation": {
       "en": "184633"
+    },
+    "wikidata": {
+      "en": "Q837"
     }
   },
   "en:netherlands": {
@@ -21166,6 +21991,9 @@
     },
     "country_code_3": {
       "en": "NLD"
+    },
+    "currency_codes": {
+      "en": "EUR"
     },
     "ecobalyse_is_part_of_eu": {
       "en": "yes"
@@ -21319,6 +22147,9 @@
     },
     "regional_entity": {
       "en": "european-union"
+    },
+    "wikidata": {
+      "en": "Q55"
     }
   },
   "en:new-caledonia": {
@@ -21327,6 +22158,9 @@
     },
     "country_code_3": {
       "en": "NCL"
+    },
+    "currency_codes": {
+      "en": "XPF"
     },
     "language_codes": {
       "en": "fr"
@@ -21416,6 +22250,12 @@
       "wo": "Kaledooni-Gu-Bees",
       "yo": "Kalẹdóníà Tuntun",
       "zh": "新喀里多尼亞"
+    },
+    "osm_relation": {
+      "en": "3407643"
+    },
+    "wikidata": {
+      "en": "Q33788"
     }
   },
   "en:new-zealand": {
@@ -21424,6 +22264,9 @@
     },
     "country_code_3": {
       "en": "NZL"
+    },
+    "currency_codes": {
+      "en": "NZD"
     },
     "language_codes": {
       "en": "en,mi"
@@ -21558,6 +22401,9 @@
     },
     "osm_relation": {
       "en": "556706"
+    },
+    "wikidata": {
+      "en": "Q664"
     }
   },
   "en:nicaragua": {
@@ -21566,6 +22412,9 @@
     },
     "country_code_3": {
       "en": "NIC"
+    },
+    "currency_codes": {
+      "en": "NIO"
     },
     "language_codes": {
       "en": "es"
@@ -21691,6 +22540,9 @@
     },
     "osm_relation": {
       "en": "287666"
+    },
+    "wikidata": {
+      "en": "Q811"
     }
   },
   "en:niger": {
@@ -21699,6 +22551,9 @@
     },
     "country_code_3": {
       "en": "NER"
+    },
+    "currency_codes": {
+      "en": "XOF"
     },
     "language_codes": {
       "en": "fr"
@@ -21829,6 +22684,9 @@
     },
     "osm_relation": {
       "en": "192786"
+    },
+    "wikidata": {
+      "en": "Q1032"
     }
   },
   "en:nigeria": {
@@ -21837,6 +22695,9 @@
     },
     "country_code_3": {
       "en": "NGA"
+    },
+    "currency_codes": {
+      "en": "NGN"
     },
     "language_codes": {
       "en": "en"
@@ -21976,6 +22837,9 @@
     },
     "osm_relation": {
       "en": "192787"
+    },
+    "wikidata": {
+      "en": "Q1033"
     }
   },
   "en:niue": {
@@ -21985,8 +22849,11 @@
     "country_code_3": {
       "en": "NIU"
     },
+    "currency_codes": {
+      "en": "NZD"
+    },
     "language_codes": {
-      "en": ""
+      "en": "en"
     },
     "name": {
       "af": "Niue",
@@ -22073,6 +22940,9 @@
     },
     "osm_relation": {
       "en": "1558556"
+    },
+    "wikidata": {
+      "en": "Q34020"
     }
   },
   "en:norfolk-island": {
@@ -22081,6 +22951,9 @@
     },
     "country_code_3": {
       "en": "NFK"
+    },
+    "currency_codes": {
+      "en": "AUD"
     },
     "language_codes": {
       "en": "en"
@@ -22160,6 +23033,12 @@
       "wo": "Dunu Norfolk",
       "yo": "Erékùṣù Norfolk",
       "zh": "诺福克岛"
+    },
+    "osm_relation": {
+      "en": "2574988"
+    },
+    "wikidata": {
+      "en": "Q31057"
     }
   },
   "en:north-korea": {
@@ -22168,6 +23047,9 @@
     },
     "country_code_3": {
       "en": "PRK"
+    },
+    "currency_codes": {
+      "en": "KPW"
     },
     "language_codes": {
       "en": "ko"
@@ -22297,6 +23179,9 @@
     },
     "osm_relation": {
       "en": "192734"
+    },
+    "wikidata": {
+      "en": "Q423"
     }
   },
   "en:north-macedonia": {
@@ -22304,6 +23189,9 @@
       "en": "MK"
     },
     "country_code_3": {
+      "en": "MKD"
+    },
+    "currency_codes": {
       "en": "MKD"
     },
     "language_codes": {
@@ -22439,6 +23327,9 @@
     },
     "osm_relation": {
       "en": "53293"
+    },
+    "wikidata": {
+      "en": "Q221"
     }
   },
   "en:northern-mariana-islands": {
@@ -22447,6 +23338,9 @@
     },
     "country_code_3": {
       "en": "MNP"
+    },
+    "currency_codes": {
+      "en": "USD"
     },
     "language_codes": {
       "en": "en,ch"
@@ -22529,6 +23423,12 @@
       "wo": "Northern Mariana Islands",
       "yo": "Àwọn Erékùṣù Apáàríwá Mariana",
       "zh": "北马里亚纳群岛"
+    },
+    "osm_relation": {
+      "en": "306004"
+    },
+    "wikidata": {
+      "en": "Q16644"
     }
   },
   "en:northland-state": {
@@ -22551,6 +23451,9 @@
     },
     "country_code_3": {
       "en": "NOR"
+    },
+    "currency_codes": {
+      "en": "NOK"
     },
     "language_codes": {
       "en": "nb"
@@ -22698,6 +23601,9 @@
     },
     "osm_relation": {
       "en": "2978650"
+    },
+    "wikidata": {
+      "en": "Q20"
     }
   },
   "en:oman": {
@@ -22706,6 +23612,9 @@
     },
     "country_code_3": {
       "en": "OMN"
+    },
+    "currency_codes": {
+      "en": "OMR"
     },
     "language_codes": {
       "en": "ar"
@@ -22832,6 +23741,9 @@
     },
     "osm_relation": {
       "en": "305138"
+    },
+    "wikidata": {
+      "en": "Q842"
     }
   },
   "en:pakistan": {
@@ -22840,6 +23752,9 @@
     },
     "country_code_3": {
       "en": "PAK"
+    },
+    "currency_codes": {
+      "en": "PKR"
     },
     "language_codes": {
       "en": "ur,en"
@@ -22980,6 +23895,9 @@
     },
     "osm_relation": {
       "en": "307573"
+    },
+    "wikidata": {
+      "en": "Q843"
     }
   },
   "en:palau": {
@@ -22988,6 +23906,9 @@
     },
     "country_code_3": {
       "en": "PLW"
+    },
+    "currency_codes": {
+      "en": "USD"
     },
     "language_codes": {
       "en": "en"
@@ -23101,6 +24022,9 @@
     },
     "osm_relation": {
       "en": "571805"
+    },
+    "wikidata": {
+      "en": "Q695"
     }
   },
   "en:palestinian-territories": {
@@ -23144,8 +24068,11 @@
     "country_code_3": {
       "en": "PAN"
     },
+    "currency_codes": {
+      "en": "PAB,USD"
+    },
     "language_codes": {
-      "en": ""
+      "en": "es"
     },
     "name": {
       "af": "Panama",
@@ -23272,6 +24199,9 @@
     },
     "osm_relation": {
       "en": "287668"
+    },
+    "wikidata": {
+      "en": "Q804"
     }
   },
   "en:papua-new-guinea": {
@@ -23280,6 +24210,9 @@
     },
     "country_code_3": {
       "en": "PNG"
+    },
+    "currency_codes": {
+      "en": "PGK"
     },
     "language_codes": {
       "en": "en,ho"
@@ -23397,6 +24330,9 @@
     },
     "osm_relation": {
       "en": "307866"
+    },
+    "wikidata": {
+      "en": "Q691"
     }
   },
   "en:paraguay": {
@@ -23405,6 +24341,9 @@
     },
     "country_code_3": {
       "en": "PRY"
+    },
+    "currency_codes": {
+      "en": "PYG"
     },
     "language_codes": {
       "en": "es,gn"
@@ -23531,6 +24470,9 @@
     },
     "osm_relation": {
       "en": "287077"
+    },
+    "wikidata": {
+      "en": "Q733"
     }
   },
   "en:peru": {
@@ -23539,6 +24481,9 @@
     },
     "country_code_3": {
       "en": "PER"
+    },
+    "currency_codes": {
+      "en": "PEN"
     },
     "language_codes": {
       "en": "es"
@@ -23683,6 +24628,9 @@
     },
     "osm_relation": {
       "en": "288247"
+    },
+    "wikidata": {
+      "en": "Q419"
     }
   },
   "en:philippines": {
@@ -23691,6 +24639,9 @@
     },
     "country_code_3": {
       "en": "PHL"
+    },
+    "currency_codes": {
+      "en": "PHP"
     },
     "language_codes": {
       "en": "en,tl"
@@ -23823,6 +24774,9 @@
     },
     "osm_relation": {
       "en": "443174"
+    },
+    "wikidata": {
+      "en": "Q928"
     }
   },
   "en:pitcairn": {
@@ -23832,8 +24786,11 @@
     "country_code_3": {
       "en": "PCN"
     },
+    "currency_codes": {
+      "en": "NZD"
+    },
     "language_codes": {
-      "en": ""
+      "en": "en"
     },
     "name": {
       "af": "Pitcairneilande",
@@ -23915,6 +24872,9 @@
     },
     "osm_relation": {
       "en": "2185375"
+    },
+    "wikidata": {
+      "en": "Q35672"
     }
   },
   "en:poland": {
@@ -23923,6 +24883,9 @@
     },
     "country_code_3": {
       "en": "POL"
+    },
+    "currency_codes": {
+      "en": "PLN"
     },
     "ecobalyse_is_part_of_eu": {
       "en": "yes"
@@ -24083,6 +25046,9 @@
     },
     "regional_entity": {
       "en": "european-union"
+    },
+    "wikidata": {
+      "en": "Q36"
     }
   },
   "en:portugal": {
@@ -24091,6 +25057,9 @@
     },
     "country_code_3": {
       "en": "PRT"
+    },
+    "currency_codes": {
+      "en": "EUR"
     },
     "ecobalyse_is_part_of_eu": {
       "en": "yes"
@@ -24244,6 +25213,9 @@
     },
     "regional_entity": {
       "en": "european-union"
+    },
+    "wikidata": {
+      "en": "Q45"
     }
   },
   "en:puerto-rico": {
@@ -24252,6 +25224,9 @@
     },
     "country_code_3": {
       "en": "PRI"
+    },
+    "currency_codes": {
+      "en": "USD"
     },
     "language_codes": {
       "en": "es,en"
@@ -24356,6 +25331,12 @@
       "wo": "Poortorikoo",
       "yo": "Púẹ́rtò Ríkò",
       "zh": "波多黎各"
+    },
+    "osm_relation": {
+      "en": "4422604"
+    },
+    "wikidata": {
+      "en": "Q1183"
     }
   },
   "en:qatar": {
@@ -24364,6 +25345,9 @@
     },
     "country_code_3": {
       "en": "QAT"
+    },
+    "currency_codes": {
+      "en": "QAR"
     },
     "language_codes": {
       "en": "ar"
@@ -24494,6 +25478,9 @@
     },
     "osm_relation": {
       "en": "3832630"
+    },
+    "wikidata": {
+      "en": "Q846"
     }
   },
   "en:republic-of-the-congo": {
@@ -24502,6 +25489,9 @@
     },
     "country_code_3": {
       "en": "COG"
+    },
+    "currency_codes": {
+      "en": "XAF"
     },
     "language_codes": {
       "en": "fr"
@@ -24627,6 +25617,9 @@
     },
     "osm_relation": {
       "en": "192794"
+    },
+    "wikidata": {
+      "en": "Q971"
     }
   },
   "en:republika-srpska": {
@@ -24697,6 +25690,9 @@
     },
     "country_code_3": {
       "en": "REU"
+    },
+    "currency_codes": {
+      "en": "EUR"
     },
     "language_codes": {
       "en": "fr"
@@ -24788,6 +25784,12 @@
       "yo": "Réunion",
       "zh": "留尼汪",
       "zu": "IRiyunion"
+    },
+    "osm_relation": {
+      "en": "1785276"
+    },
+    "wikidata": {
+      "en": "Q17070"
     }
   },
   "en:romania": {
@@ -24796,6 +25798,9 @@
     },
     "country_code_3": {
       "en": "ROU"
+    },
+    "currency_codes": {
+      "en": "RON"
     },
     "ecobalyse_is_part_of_eu": {
       "en": "yes"
@@ -24943,6 +25948,9 @@
     },
     "regional_entity": {
       "en": "european-union"
+    },
+    "wikidata": {
+      "en": "Q218"
     }
   },
   "en:russia": {
@@ -24951,6 +25959,9 @@
     },
     "country_code_3": {
       "en": "RUS"
+    },
+    "currency_codes": {
+      "en": "RUB"
     },
     "language_codes": {
       "en": "ru"
@@ -25125,6 +26136,9 @@
     },
     "osm_relation": {
       "en": "60189"
+    },
+    "wikidata": {
+      "en": "Q159"
     }
   },
   "en:rwanda": {
@@ -25133,6 +26147,9 @@
     },
     "country_code_3": {
       "en": "RWA"
+    },
+    "currency_codes": {
+      "en": "RWF"
     },
     "language_codes": {
       "en": "en,fr,rw"
@@ -25268,6 +26285,9 @@
     },
     "osm_relation": {
       "en": "171496"
+    },
+    "wikidata": {
+      "en": "Q1037"
     }
   },
   "en:saba": {
@@ -25338,6 +26358,9 @@
     "country_code_3": {
       "en": "BLM"
     },
+    "currency_codes": {
+      "en": "EUR"
+    },
     "language_codes": {
       "en": "fr"
     },
@@ -25403,6 +26426,12 @@
       "vi": "Saint-Barthélemy",
       "yo": "Saint Barthélemy",
       "zh": "聖巴泰勒米島"
+    },
+    "osm_relation": {
+      "en": "537967"
+    },
+    "wikidata": {
+      "en": "Q25362"
     }
   },
   "en:saint-helena": {
@@ -25412,8 +26441,11 @@
     "country_code_3": {
       "en": "SHN"
     },
+    "currency_codes": {
+      "en": "SHP"
+    },
     "language_codes": {
-      "en": ""
+      "en": "en"
     },
     "name": {
       "af": "Sint Helena",
@@ -25463,6 +26495,9 @@
     },
     "osm_relation": {
       "en": "1964272"
+    },
+    "wikidata": {
+      "en": "Q192184"
     }
   },
   "en:saint-kitts-and-nevis": {
@@ -25471,6 +26506,9 @@
     },
     "country_code_3": {
       "en": "KNA"
+    },
+    "currency_codes": {
+      "en": "XCD"
     },
     "language_codes": {
       "en": "en"
@@ -25586,6 +26624,9 @@
     },
     "osm_relation": {
       "en": "536899"
+    },
+    "wikidata": {
+      "en": "Q763"
     }
   },
   "en:saint-lucia": {
@@ -25594,6 +26635,9 @@
     },
     "country_code_3": {
       "en": "LCA"
+    },
+    "currency_codes": {
+      "en": "XCD"
     },
     "language_codes": {
       "en": "en"
@@ -25706,6 +26750,9 @@
     },
     "osm_relation": {
       "en": "550728"
+    },
+    "wikidata": {
+      "en": "Q760"
     }
   },
   "en:saint-martin": {
@@ -25714,6 +26761,9 @@
     },
     "country_code_3": {
       "en": "MAF"
+    },
+    "currency_codes": {
+      "en": "EUR"
     },
     "language_codes": {
       "en": "fr"
@@ -25770,6 +26820,12 @@
       "vi": "Saint-Martin",
       "yo": "Ìkólẹ̀jọ Saint Martin",
       "zh": "法屬聖馬丁"
+    },
+    "osm_relation": {
+      "en": "1891583"
+    },
+    "wikidata": {
+      "en": "Q126125"
     }
   },
   "en:saint-pierre-and-miquelon": {
@@ -25778,6 +26834,9 @@
     },
     "country_code_3": {
       "en": "SPM"
+    },
+    "currency_codes": {
+      "en": "EUR"
     },
     "language_codes": {
       "en": "fr"
@@ -25862,6 +26921,12 @@
       "wo": "Saint Pierre ak Miquelon",
       "yo": "Saint Pierre àti Mìkẹ́lọ̀n",
       "zh": "圣皮埃尔和密克隆群岛"
+    },
+    "osm_relation": {
+      "en": "3406826"
+    },
+    "wikidata": {
+      "en": "Q34617"
     }
   },
   "en:saint-vincent-and-the-grenadines": {
@@ -25870,6 +26935,9 @@
     },
     "country_code_3": {
       "en": "VCT"
+    },
+    "currency_codes": {
+      "en": "XCD"
     },
     "language_codes": {
       "en": "en"
@@ -25977,6 +27045,9 @@
     },
     "osm_relation": {
       "en": "550725"
+    },
+    "wikidata": {
+      "en": "Q757"
     }
   },
   "en:samoa": {
@@ -25985,6 +27056,9 @@
     },
     "country_code_3": {
       "en": "WSM"
+    },
+    "currency_codes": {
+      "en": "WST"
     },
     "language_codes": {
       "en": "en,sm"
@@ -26101,6 +27175,9 @@
     },
     "osm_relation": {
       "en": "1872673"
+    },
+    "wikidata": {
+      "en": "Q683"
     }
   },
   "en:san-marino": {
@@ -26109,6 +27186,9 @@
     },
     "country_code_3": {
       "en": "SMR"
+    },
+    "currency_codes": {
+      "en": "EUR"
     },
     "language_codes": {
       "en": "it"
@@ -26243,6 +27323,9 @@
     },
     "osm_relation": {
       "en": "54624"
+    },
+    "wikidata": {
+      "en": "Q238"
     }
   },
   "en:sao-tome-and-principe": {
@@ -26251,6 +27334,9 @@
     },
     "country_code_3": {
       "en": "STP"
+    },
+    "currency_codes": {
+      "en": "STN"
     },
     "language_codes": {
       "en": "pt"
@@ -26371,6 +27457,9 @@
     },
     "osm_relation": {
       "en": "535880"
+    },
+    "wikidata": {
+      "en": "Q1039"
     }
   },
   "en:saudi-arabia": {
@@ -26379,6 +27468,9 @@
     },
     "country_code_3": {
       "en": "SAU"
+    },
+    "currency_codes": {
+      "en": "SAR"
     },
     "language_codes": {
       "en": "ar"
@@ -26514,6 +27606,9 @@
     },
     "osm_relation": {
       "en": "307584"
+    },
+    "wikidata": {
+      "en": "Q851"
     }
   },
   "en:senegal": {
@@ -26522,6 +27617,9 @@
     },
     "country_code_3": {
       "en": "SEN"
+    },
+    "currency_codes": {
+      "en": "XOF"
     },
     "language_codes": {
       "en": "fr"
@@ -26656,6 +27754,9 @@
     },
     "osm_relation": {
       "en": "192775"
+    },
+    "wikidata": {
+      "en": "Q1041"
     }
   },
   "en:serbia": {
@@ -26664,6 +27765,9 @@
     },
     "country_code_3": {
       "en": "SRB"
+    },
+    "currency_codes": {
+      "en": "RSD"
     },
     "language_codes": {
       "en": "sr"
@@ -26805,6 +27909,9 @@
     },
     "osm_relation": {
       "en": "1741311"
+    },
+    "wikidata": {
+      "en": "Q403"
     }
   },
   "en:seychelles": {
@@ -26813,6 +27920,9 @@
     },
     "country_code_3": {
       "en": "SYC"
+    },
+    "currency_codes": {
+      "en": "SCR"
     },
     "language_codes": {
       "en": "fr,en"
@@ -26939,6 +28049,9 @@
     },
     "osm_relation": {
       "en": "536765"
+    },
+    "wikidata": {
+      "en": "Q1042"
     }
   },
   "en:sierra-leone": {
@@ -26946,6 +28059,9 @@
       "en": "SL"
     },
     "country_code_3": {
+      "en": "SLE"
+    },
+    "currency_codes": {
       "en": "SLE"
     },
     "language_codes": {
@@ -27077,6 +28193,9 @@
     },
     "osm_relation": {
       "en": "192777"
+    },
+    "wikidata": {
+      "en": "Q1044"
     }
   },
   "en:singapore": {
@@ -27085,6 +28204,9 @@
     },
     "country_code_3": {
       "en": "SGP"
+    },
+    "currency_codes": {
+      "en": "SGD"
     },
     "language_codes": {
       "en": "en,ta,zh,ms"
@@ -27222,6 +28344,9 @@
     },
     "osm_relation": {
       "en": "536780"
+    },
+    "wikidata": {
+      "en": "Q334"
     }
   },
   "en:sint-eustatius": {
@@ -27288,6 +28413,9 @@
     "country_code_3": {
       "en": "SXM"
     },
+    "currency_codes": {
+      "en": "XCG"
+    },
     "language_codes": {
       "en": "en,nl"
     },
@@ -27346,6 +28474,12 @@
       "ur": "سینٹ مارٹن",
       "vi": "Sint Maarten",
       "zh": "荷屬聖馬丁"
+    },
+    "osm_relation": {
+      "en": "1231790"
+    },
+    "wikidata": {
+      "en": "Q26273"
     }
   },
   "en:slovakia": {
@@ -27354,6 +28488,9 @@
     },
     "country_code_3": {
       "en": "SVK"
+    },
+    "currency_codes": {
+      "en": "EUR"
     },
     "ecobalyse_is_part_of_eu": {
       "en": "yes"
@@ -27497,6 +28634,9 @@
     },
     "regional_entity": {
       "en": "european-union"
+    },
+    "wikidata": {
+      "en": "Q214"
     }
   },
   "en:slovenia": {
@@ -27505,6 +28645,9 @@
     },
     "country_code_3": {
       "en": "SVN"
+    },
+    "currency_codes": {
+      "en": "EUR"
     },
     "ecobalyse_is_part_of_eu": {
       "en": "yes"
@@ -27650,6 +28793,9 @@
     },
     "regional_entity": {
       "en": "european-union"
+    },
+    "wikidata": {
+      "en": "Q215"
     }
   },
   "en:solomon-islands": {
@@ -27658,6 +28804,9 @@
     },
     "country_code_3": {
       "en": "SLB"
+    },
+    "currency_codes": {
+      "en": "SBD"
     },
     "language_codes": {
       "en": "en"
@@ -27774,6 +28923,9 @@
     },
     "osm_relation": {
       "en": "1857436"
+    },
+    "wikidata": {
+      "en": "Q685"
     }
   },
   "en:somalia": {
@@ -27782,6 +28934,9 @@
     },
     "country_code_3": {
       "en": "SOM"
+    },
+    "currency_codes": {
+      "en": "SOS"
     },
     "language_codes": {
       "en": "so,ar"
@@ -27918,6 +29073,9 @@
     },
     "osm_relation": {
       "en": "192799"
+    },
+    "wikidata": {
+      "en": "Q1045"
     }
   },
   "en:south-africa": {
@@ -27926,6 +29084,9 @@
     },
     "country_code_3": {
       "en": "ZAF"
+    },
+    "currency_codes": {
+      "en": "ZAR"
     },
     "language_codes": {
       "en": "en,zu,xh,af,ve,ss,tn,ts,st,nr"
@@ -28073,6 +29234,9 @@
     },
     "osm_relation": {
       "en": "1252792"
+    },
+    "wikidata": {
+      "en": "Q258"
     }
   },
   "en:south-georgia-and-the-south-sandwich-islands": {
@@ -28081,6 +29245,9 @@
     },
     "country_code_3": {
       "en": "SGS"
+    },
+    "currency_codes": {
+      "en": "GBP"
     },
     "language_codes": {
       "en": "en"
@@ -28166,6 +29333,9 @@
     },
     "osm_relation": {
       "en": "1983628"
+    },
+    "wikidata": {
+      "en": "Q35086"
     }
   },
   "en:south-korea": {
@@ -28174,6 +29344,9 @@
     },
     "country_code_3": {
       "en": "KOR"
+    },
+    "currency_codes": {
+      "en": "KRW"
     },
     "language_codes": {
       "en": "ko"
@@ -28314,6 +29487,9 @@
     },
     "osm_relation": {
       "en": "307756"
+    },
+    "wikidata": {
+      "en": "Q884"
     }
   },
   "en:south-sudan": {
@@ -28322,6 +29498,9 @@
     },
     "country_code_3": {
       "en": "SSD"
+    },
+    "currency_codes": {
+      "en": "SSP"
     },
     "language_codes": {
       "en": "en"
@@ -28439,6 +29618,9 @@
     },
     "osm_relation": {
       "en": "1656678"
+    },
+    "wikidata": {
+      "en": "Q958"
     }
   },
   "en:soviet-union": {
@@ -28565,6 +29747,9 @@
     },
     "country_code_3": {
       "en": "ESP"
+    },
+    "currency_codes": {
+      "en": "EUR"
     },
     "ecobalyse_is_part_of_eu": {
       "en": "yes"
@@ -28724,6 +29909,9 @@
     },
     "regional_entity": {
       "en": "european-union"
+    },
+    "wikidata": {
+      "en": "Q29"
     }
   },
   "en:sri-lanka": {
@@ -28732,6 +29920,9 @@
     },
     "country_code_3": {
       "en": "LKA"
+    },
+    "currency_codes": {
+      "en": "LKR"
     },
     "language_codes": {
       "en": "si,ta"
@@ -28864,6 +30055,9 @@
     },
     "osm_relation": {
       "en": "536807"
+    },
+    "wikidata": {
+      "en": "Q854"
     }
   },
   "en:state-of-palestine": {
@@ -28872,6 +30066,9 @@
     },
     "country_code_3": {
       "en": "PSE"
+    },
+    "currency_codes": {
+      "en": "ILS,JOD"
     },
     "language_codes": {
       "en": "ar"
@@ -28932,6 +30129,12 @@
       "wa": "Palestene",
       "yo": "Orílẹ̀-èdè Palẹstínì",
       "zh": "巴勒斯坦国"
+    },
+    "osm_relation": {
+      "en": "1703814"
+    },
+    "wikidata": {
+      "en": "Q219060"
     }
   },
   "en:sudan": {
@@ -28940,6 +30143,9 @@
     },
     "country_code_3": {
       "en": "SDN"
+    },
+    "currency_codes": {
+      "en": "SDG"
     },
     "language_codes": {
       "en": "ar,en"
@@ -29082,6 +30288,9 @@
     },
     "osm_relation": {
       "en": "192789"
+    },
+    "wikidata": {
+      "en": "Q1049"
     }
   },
   "en:suriname": {
@@ -29090,6 +30299,9 @@
     },
     "country_code_3": {
       "en": "SUR"
+    },
+    "currency_codes": {
+      "en": "SRD"
     },
     "language_codes": {
       "en": "nl"
@@ -29213,6 +30425,9 @@
     },
     "osm_relation": {
       "en": "287082"
+    },
+    "wikidata": {
+      "en": "Q730"
     }
   },
   "en:svalbard-and-jan-mayen": {
@@ -29222,8 +30437,11 @@
     "country_code_3": {
       "en": "SJM"
     },
+    "currency_codes": {
+      "en": "NOK"
+    },
     "language_codes": {
-      "en": ""
+      "en": "nb"
     },
     "name": {
       "ar": "سفالبارد ويان ماين",
@@ -29255,6 +30473,12 @@
       "wo": "Swalbard ak Jan Mayen",
       "yo": "Svalbard àti Jan Mayen",
       "zh": "斯瓦尔巴和扬马延"
+    },
+    "osm_relation": {
+      "en": "3245620"
+    },
+    "wikidata": {
+      "en": "Q842829"
     }
   },
   "en:swaziland": {
@@ -29263,6 +30487,9 @@
     },
     "country_code_3": {
       "en": "SWZ"
+    },
+    "currency_codes": {
+      "en": "SZL"
     },
     "language_codes": {
       "en": "en,ss"
@@ -29392,6 +30619,9 @@
     },
     "osm_relation": {
       "en": "88210"
+    },
+    "wikidata": {
+      "en": "Q1050"
     }
   },
   "en:sweden": {
@@ -29400,6 +30630,9 @@
     },
     "country_code_3": {
       "en": "SWE"
+    },
+    "currency_codes": {
+      "en": "SEK"
     },
     "ecobalyse_is_part_of_eu": {
       "en": "yes"
@@ -29556,6 +30789,9 @@
     },
     "regional_entity": {
       "en": "european-union"
+    },
+    "wikidata": {
+      "en": "Q34"
     }
   },
   "en:switzerland": {
@@ -29564,6 +30800,9 @@
     },
     "country_code_3": {
       "en": "CHE"
+    },
+    "currency_codes": {
+      "en": "CHF"
     },
     "language_codes": {
       "en": "de,fr,it"
@@ -29703,6 +30942,9 @@
     },
     "osm_relation": {
       "en": "51701"
+    },
+    "wikidata": {
+      "en": "Q39"
     }
   },
   "en:syria": {
@@ -29711,6 +30953,9 @@
     },
     "country_code_3": {
       "en": "SYR"
+    },
+    "currency_codes": {
+      "en": "SYP"
     },
     "language_codes": {
       "en": "ar"
@@ -29845,6 +31090,9 @@
     },
     "osm_relation": {
       "en": "184840"
+    },
+    "wikidata": {
+      "en": "Q858"
     }
   },
   "en:taiwan": {
@@ -29853,6 +31101,9 @@
     },
     "country_code_3": {
       "en": "TWN"
+    },
+    "currency_codes": {
+      "en": "TWD"
     },
     "language_codes": {
       "en": "zh"
@@ -29976,6 +31227,9 @@
     },
     "osm_relation": {
       "en": "449220"
+    },
+    "wikidata": {
+      "en": "Q865"
     }
   },
   "en:tajikistan": {
@@ -29984,6 +31238,9 @@
     },
     "country_code_3": {
       "en": "TJK"
+    },
+    "currency_codes": {
+      "en": "TJS"
     },
     "language_codes": {
       "en": "ru,tg"
@@ -30113,6 +31370,9 @@
     },
     "osm_relation": {
       "en": "214626"
+    },
+    "wikidata": {
+      "en": "Q863"
     }
   },
   "en:tanzania": {
@@ -30121,6 +31381,9 @@
     },
     "country_code_3": {
       "en": "TZA"
+    },
+    "currency_codes": {
+      "en": "TZS"
     },
     "language_codes": {
       "en": "en,sw"
@@ -30263,6 +31526,9 @@
     },
     "osm_relation": {
       "en": "195270"
+    },
+    "wikidata": {
+      "en": "Q924"
     }
   },
   "en:thailand": {
@@ -30271,6 +31537,9 @@
     },
     "country_code_3": {
       "en": "THA"
+    },
+    "currency_codes": {
+      "en": "THB"
     },
     "language_codes": {
       "en": "th"
@@ -30406,6 +31675,9 @@
     },
     "osm_relation": {
       "en": "2067731"
+    },
+    "wikidata": {
+      "en": "Q869"
     }
   },
   "en:the-bahamas": {
@@ -30414,6 +31686,9 @@
     },
     "country_code_3": {
       "en": "BHS"
+    },
+    "currency_codes": {
+      "en": "BSD"
     },
     "language_codes": {
       "en": "en"
@@ -30539,6 +31814,9 @@
     },
     "osm_relation": {
       "en": "547469"
+    },
+    "wikidata": {
+      "en": "Q778"
     }
   },
   "en:timor-leste": {
@@ -30547,6 +31825,9 @@
     },
     "country_code_3": {
       "en": "TLS"
+    },
+    "currency_codes": {
+      "en": "USD"
     },
     "language_codes": {
       "en": "pt"
@@ -30669,6 +31950,9 @@
     },
     "osm_relation": {
       "en": "305142"
+    },
+    "wikidata": {
+      "en": "Q574"
     }
   },
   "en:togo": {
@@ -30677,6 +31961,9 @@
     },
     "country_code_3": {
       "en": "TGO"
+    },
+    "currency_codes": {
+      "en": "XOF"
     },
     "language_codes": {
       "en": "fr"
@@ -30811,6 +32098,9 @@
     },
     "osm_relation": {
       "en": "192782"
+    },
+    "wikidata": {
+      "en": "Q945"
     }
   },
   "en:tokelau": {
@@ -30820,8 +32110,11 @@
     "country_code_3": {
       "en": "TKL"
     },
+    "currency_codes": {
+      "en": "NZD"
+    },
     "language_codes": {
-      "en": ""
+      "en": "en"
     },
     "name": {
       "af": "Tokelau",
@@ -30899,6 +32192,9 @@
     },
     "osm_relation": {
       "en": "2186600"
+    },
+    "wikidata": {
+      "en": "Q36823"
     }
   },
   "en:tonga": {
@@ -30907,6 +32203,9 @@
     },
     "country_code_3": {
       "en": "TON"
+    },
+    "currency_codes": {
+      "en": "TOP"
     },
     "language_codes": {
       "en": "en,to"
@@ -31025,6 +32324,9 @@
     },
     "osm_relation": {
       "en": "2186665"
+    },
+    "wikidata": {
+      "en": "Q678"
     }
   },
   "en:trinidad-and-tobago": {
@@ -31033,6 +32335,9 @@
     },
     "country_code_3": {
       "en": "TTO"
+    },
+    "currency_codes": {
+      "en": "TTD"
     },
     "language_codes": {
       "en": "en"
@@ -31145,6 +32450,9 @@
     },
     "osm_relation": {
       "en": "555717"
+    },
+    "wikidata": {
+      "en": "Q754"
     }
   },
   "en:tunisia": {
@@ -31153,6 +32461,9 @@
     },
     "country_code_3": {
       "en": "TUN"
+    },
+    "currency_codes": {
+      "en": "TND"
     },
     "language_codes": {
       "en": "ar"
@@ -31286,6 +32597,9 @@
     },
     "osm_relation": {
       "en": "192757"
+    },
+    "wikidata": {
+      "en": "Q948"
     }
   },
   "en:turkey": {
@@ -31294,6 +32608,9 @@
     },
     "country_code_3": {
       "en": "TUR"
+    },
+    "currency_codes": {
+      "en": "TRY"
     },
     "language_codes": {
       "en": "tr"
@@ -31446,6 +32763,9 @@
     },
     "osm_relation": {
       "en": "174737"
+    },
+    "wikidata": {
+      "en": "Q43"
     }
   },
   "en:turkmenistan": {
@@ -31454,6 +32774,9 @@
     },
     "country_code_3": {
       "en": "TKM"
+    },
+    "currency_codes": {
+      "en": "TMT"
     },
     "language_codes": {
       "en": "tk"
@@ -31583,6 +32906,9 @@
     },
     "osm_relation": {
       "en": "223026"
+    },
+    "wikidata": {
+      "en": "Q874"
     }
   },
   "en:turks-and-caicos-islands": {
@@ -31592,8 +32918,11 @@
     "country_code_3": {
       "en": "TCA"
     },
+    "currency_codes": {
+      "en": "USD"
+    },
     "language_codes": {
-      "en": ""
+      "en": "en"
     },
     "name": {
       "af": "Turks- en Caicos-eilande",
@@ -31679,6 +33008,9 @@
     },
     "osm_relation": {
       "en": "547479"
+    },
+    "wikidata": {
+      "en": "Q18221"
     }
   },
   "en:tuvalu": {
@@ -31687,6 +33019,9 @@
     },
     "country_code_3": {
       "en": "TUV"
+    },
+    "currency_codes": {
+      "en": "AUD"
     },
     "language_codes": {
       "en": "en"
@@ -31804,6 +33139,9 @@
     },
     "osm_relation": {
       "en": "2177266"
+    },
+    "wikidata": {
+      "en": "Q672"
     }
   },
   "en:uganda": {
@@ -31812,6 +33150,9 @@
     },
     "country_code_3": {
       "en": "UGA"
+    },
+    "currency_codes": {
+      "en": "UGX"
     },
     "language_codes": {
       "en": "en,sw"
@@ -31946,6 +33287,9 @@
     },
     "osm_relation": {
       "en": "192796"
+    },
+    "wikidata": {
+      "en": "Q1036"
     }
   },
   "en:ukraine": {
@@ -31954,6 +33298,9 @@
     },
     "country_code_3": {
       "en": "UKR"
+    },
+    "currency_codes": {
+      "en": "UAH"
     },
     "language_codes": {
       "en": "uk"
@@ -32098,6 +33445,9 @@
     },
     "osm_relation": {
       "en": "60199"
+    },
+    "wikidata": {
+      "en": "Q212"
     }
   },
   "en:united-arab-emirates": {
@@ -32106,6 +33456,9 @@
     },
     "country_code_3": {
       "en": "ARE"
+    },
+    "currency_codes": {
+      "en": "AED"
     },
     "language_codes": {
       "en": "ar"
@@ -32234,6 +33587,9 @@
     },
     "osm_relation": {
       "en": "307763"
+    },
+    "wikidata": {
+      "en": "Q878"
     }
   },
   "en:united-kingdom": {
@@ -32242,6 +33598,9 @@
     },
     "country_code_3": {
       "en": "GBR"
+    },
+    "currency_codes": {
+      "en": "GBP"
     },
     "ecobalyse_is_part_of_eu": {
       "en": "yes"
@@ -32396,6 +33755,9 @@
     },
     "osm_relation": {
       "en": "62149"
+    },
+    "wikidata": {
+      "en": "Q145"
     }
   },
   "en:united-states": {
@@ -32404,6 +33766,9 @@
     },
     "country_code_3": {
       "en": "USA"
+    },
+    "currency_codes": {
+      "en": "USD"
     },
     "language_codes": {
       "en": "en"
@@ -32571,6 +33936,9 @@
     },
     "osm_relation": {
       "en": "148838"
+    },
+    "wikidata": {
+      "en": "Q30"
     }
   },
   "en:united-states-minor-outlying-islands": {
@@ -32580,8 +33948,11 @@
     "country_code_3": {
       "en": "UMI"
     },
+    "currency_codes": {
+      "en": "USD"
+    },
     "language_codes": {
-      "en": ""
+      "en": "en"
     },
     "name": {
       "af": "Klein afgeleë eilande van die Verenigde State van Amerika",
@@ -32630,6 +34001,12 @@
       "wo": "United States Minor Outlying Islands",
       "yo": "Àwọn Erékùṣù Kékèké Orílẹ̀-èdè Amẹ́ríkà",
       "zh": "美国本土外小岛屿"
+    },
+    "osm_relation": {
+      "en": "2185386"
+    },
+    "wikidata": {
+      "en": "Q16645"
     }
   },
   "en:uruguay": {
@@ -32638,6 +34015,9 @@
     },
     "country_code_3": {
       "en": "URY"
+    },
+    "currency_codes": {
+      "en": "UYU"
     },
     "language_codes": {
       "en": "es"
@@ -32769,6 +34149,9 @@
     },
     "osm_relation": {
       "en": "287072"
+    },
+    "wikidata": {
+      "en": "Q77"
     }
   },
   "en:uzbekistan": {
@@ -32777,6 +34160,9 @@
     },
     "country_code_3": {
       "en": "UZB"
+    },
+    "currency_codes": {
+      "en": "UZS"
     },
     "language_codes": {
       "en": "uz"
@@ -32903,6 +34289,9 @@
     },
     "osm_relation": {
       "en": "196240"
+    },
+    "wikidata": {
+      "en": "Q265"
     }
   },
   "en:vanuatu": {
@@ -32911,6 +34300,9 @@
     },
     "country_code_3": {
       "en": "VUT"
+    },
+    "currency_codes": {
+      "en": "VUV"
     },
     "language_codes": {
       "en": "fr,en,bi"
@@ -33030,6 +34422,9 @@
     },
     "osm_relation": {
       "en": "2177246"
+    },
+    "wikidata": {
+      "en": "Q686"
     }
   },
   "en:vatican-city": {
@@ -33038,6 +34433,9 @@
     },
     "country_code_3": {
       "en": "VAT"
+    },
+    "currency_codes": {
+      "en": "EUR"
     },
     "language_codes": {
       "en": "it,la"
@@ -33177,6 +34575,9 @@
     },
     "osm_relation": {
       "en": "36989"
+    },
+    "wikidata": {
+      "en": "Q237"
     }
   },
   "en:venezuela": {
@@ -33185,6 +34586,9 @@
     },
     "country_code_3": {
       "en": "VEN"
+    },
+    "currency_codes": {
+      "en": "VES"
     },
     "language_codes": {
       "en": "es"
@@ -33319,6 +34723,9 @@
     },
     "osm_relation": {
       "en": "272644"
+    },
+    "wikidata": {
+      "en": "Q717"
     }
   },
   "en:vietnam": {
@@ -33327,6 +34734,9 @@
     },
     "country_code_3": {
       "en": "VNM"
+    },
+    "currency_codes": {
+      "en": "VND"
     },
     "language_codes": {
       "en": "vi"
@@ -33481,6 +34891,9 @@
     },
     "osm_relation": {
       "en": "49915"
+    },
+    "wikidata": {
+      "en": "Q881"
     }
   },
   "en:virgin-islands-of-the-united-states": {
@@ -33489,6 +34902,9 @@
     },
     "country_code_3": {
       "en": "VIR"
+    },
+    "currency_codes": {
+      "en": "USD"
     },
     "language_codes": {
       "en": "en"
@@ -33572,6 +34988,12 @@
       "vi": "Quần đảo Virgin thuộc Mỹ",
       "yo": "Àwọn Erékùṣù Wúndíá ti Amẹ́ríkà",
       "zh": "美屬維爾京群島"
+    },
+    "osm_relation": {
+      "en": "286898"
+    },
+    "wikidata": {
+      "en": "Q11703"
     }
   },
   "en:wallis-and-futuna": {
@@ -33581,8 +35003,11 @@
     "country_code_3": {
       "en": "WLF"
     },
+    "currency_codes": {
+      "en": "XPF"
+    },
     "language_codes": {
-      "en": ""
+      "en": "fr"
     },
     "name": {
       "af": "Wallis en Futuna",
@@ -33660,6 +35085,12 @@
       "wo": "Wallis ak Futuna",
       "yo": "Wallis àti Futuna",
       "zh": "瓦利斯和富圖納群島"
+    },
+    "osm_relation": {
+      "en": "3412448"
+    },
+    "wikidata": {
+      "en": "Q35555"
     }
   },
   "en:western-sahara": {
@@ -33669,8 +35100,11 @@
     "country_code_3": {
       "en": "ESH"
     },
+    "currency_codes": {
+      "en": "MAD"
+    },
     "language_codes": {
-      "en": ""
+      "en": "ar,es"
     },
     "name": {
       "af": "Wes-Sahara",
@@ -33768,6 +35202,12 @@
       "wo": "Sahara gu Sowwu",
       "yo": "Apáìwọ̀orùn Sàhárà",
       "zh": "西撒哈拉"
+    },
+    "osm_relation": {
+      "en": "2559126"
+    },
+    "wikidata": {
+      "en": "Q6250"
     }
   },
   "en:world": {
@@ -33789,7 +35229,7 @@
       "de": "Welt",
       "dv": "ދުނިޔެ",
       "el": "κόσμος",
-      "en": "world",
+      "en": "World",
       "eo": "Mondo",
       "es": "Mundo",
       "et": "Maailm",
@@ -33878,6 +35318,9 @@
     },
     "country_code_3": {
       "en": "YEM"
+    },
+    "currency_codes": {
+      "en": "YER"
     },
     "language_codes": {
       "en": "ar"
@@ -34010,6 +35453,9 @@
     },
     "osm_relation": {
       "en": "305092"
+    },
+    "wikidata": {
+      "en": "Q805"
     }
   },
   "en:yugoslavia": {
@@ -34104,6 +35550,9 @@
       "vi": "Nam Tư",
       "yi": "יוגאסלאוויע",
       "zh": "南斯拉夫"
+    },
+    "wikidata": {
+      "en": "Q36704"
     }
   },
   "en:zambia": {
@@ -34112,6 +35561,9 @@
     },
     "country_code_3": {
       "en": "ZMB"
+    },
+    "currency_codes": {
+      "en": "ZMW"
     },
     "language_codes": {
       "en": "en"
@@ -34242,6 +35694,9 @@
     },
     "osm_relation": {
       "en": "195271"
+    },
+    "wikidata": {
+      "en": "Q953"
     }
   },
   "en:zimbabwe": {
@@ -34250,6 +35705,9 @@
     },
     "country_code_3": {
       "en": "ZWE"
+    },
+    "currency_codes": {
+      "en": "ZWG,USD"
     },
     "language_codes": {
       "en": "en,sn,nd"
@@ -34386,6 +35844,9 @@
     },
     "osm_relation": {
       "en": "195272"
+    },
+    "wikidata": {
+      "en": "Q954"
     }
   }
 }

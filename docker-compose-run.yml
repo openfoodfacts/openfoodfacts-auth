@@ -14,6 +14,7 @@ services:
       - KC_HOSTNAME_BACKCHANNEL_DYNAMIC=true
       - SMTP_SERVER
       - SMTP_PORT
+      - SMTP_STARTTLS
       - SMTP_AUTH
       - SMTP_USER
       - SMTP_PASSWORD
