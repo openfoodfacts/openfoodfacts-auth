@@ -2,8 +2,11 @@ name: Check for a Keycloak version change
 
 on:
   pull_request:
-    branches: 
+    branches:
       - main
+    paths:
+      - 'pom.xml'
+      - 'Dockerfile'
 
 env:
   REGISTRY: ghcr.io
