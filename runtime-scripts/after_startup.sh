@@ -26,6 +26,21 @@ function wait_for_keycloak() {
   fi
 }
 
+# Extract a client scope id from a kcadm client-scopes listing by scope name.
+# kcadm pretty-prints one field per line. The image has no awk, so look only
+# immediately around the name line (a wider grep window can pick up the id of
+# the preceding scope).
+function find_client_scope_id() {
+  local -r scope_name="$1"
+  local listing id
+  listing=$(cat)
+  id=$(echo "$listing" | grep -B1 "\"name\"[ ]*:[ ]*\"$scope_name\"" | grep -o '"id"[ ]*:[ ]*"[^"]*"' | head -1 | cut -d'"' -f4)
+  if [[ -z "$id" ]]; then
+    id=$(echo "$listing" | grep -A1 "\"name\"[ ]*:[ ]*\"$scope_name\"" | grep -o '"id"[ ]*:[ ]*"[^"]*"' | head -1 | cut -d'"' -f4)
+  fi
+  echo "$id"
+}
+
 # Docker healthcheck waits for this file to appear and for port to be open
 rm -f /tmp/health
 
@@ -135,8 +150,124 @@ else
     echo "$(date -u) *** Test clients created ***"
   fi
 
+  # Migration: ensure the products:write client scope and its products
+  # audience mapper exist. The realm JSON import above only runs for new
+  # instances, so existing realms (staging, production, long-lived dev
+  # volumes) need this explicitly.
+  # All probes are idempotent: re-running against an up-to-date realm is a no-op.
+  echo "$(date -u) *** Ensuring products:write client scope ***"
+  PRODUCTS_SCOPE_READY=false
+  SCOPE_LIST=$(/opt/keycloak/bin/kcadm.sh get client-scopes -r openfoodfacts --fields id,name 2> /dev/null)
+  PRODUCTS_WRITE_ID=$(echo "$SCOPE_LIST" | find_client_scope_id products:write)
+  PRODUCTS_READ_ID=$(echo "$SCOPE_LIST" | find_client_scope_id products:read)
+  if [[ -z "$PRODUCTS_WRITE_ID" ]]; then
+    echo "$(date -u) *** Creating products:write client scope ***"
+    if /opt/keycloak/bin/kcadm.sh create client-scopes -r openfoodfacts -f /opt/off/products_write_scope.json; then
+      SCOPE_LIST=$(/opt/keycloak/bin/kcadm.sh get client-scopes -r openfoodfacts --fields id,name 2> /dev/null)
+      PRODUCTS_WRITE_ID=$(echo "$SCOPE_LIST" | find_client_scope_id products:write)
+    else
+      echo "$(date -u) *** Failed to create products:write client scope ***"
+    fi
+  fi
+  if [[ -n "$PRODUCTS_WRITE_ID" ]]; then
+    echo "$(date -u) *** Ensuring products audience mapper ***"
+    MAPPERS=$(/opt/keycloak/bin/kcadm.sh get client-scopes/$PRODUCTS_WRITE_ID/protocol-mappers/models -r openfoodfacts 2> /dev/null)
+    if ! echo "$MAPPERS" | grep -q '"included.custom.audience"[ ]*:[ ]*"products"'; then
+      echo "$(date -u) *** Creating products audience mapper ***"
+      if ! /opt/keycloak/bin/kcadm.sh create client-scopes/$PRODUCTS_WRITE_ID/protocol-mappers/models -r openfoodfacts -f /opt/off/products_write_audience_mapper.json; then
+        echo "$(date -u) *** Failed to create products audience mapper ***"
+      fi
+      MAPPERS=$(/opt/keycloak/bin/kcadm.sh get client-scopes/$PRODUCTS_WRITE_ID/protocol-mappers/models -r openfoodfacts 2> /dev/null)
+    fi
+    if echo "$MAPPERS" | grep -q '"included.custom.audience"[ ]*:[ ]*"products"'; then
+      PRODUCTS_SCOPE_READY=true
+    else
+      echo "$(date -u) *** products:write scope is missing its products audience mapper ***"
+    fi
+  else
+    echo "$(date -u) *** Failed to determine products:write scope id ***"
+  fi
+
+  # products:read only ever shipped in a draft of this change, with the realm
+  # import id below. Never delete a products:read scope an operator created
+  # independently, only retire the draft scope once its replacement is fully
+  # provisioned, and only in dev/test where the affected client assignments
+  # can be reconciled (and the volume rebuilt if the change is reverted).
+  OBSOLETE_PRODUCTS_READ_ID="14cdc9d1-0d26-4287-ac75-7fed2a366f23"
+  RETIRE_PRODUCTS_READ=false
+  if [[ "$KEYCLOAK_STARTUP" == "dev" || "$KEYCLOAK_STARTUP" == "test" ]] \
+    && [[ -n "$PRODUCTS_READ_ID" && "$PRODUCTS_READ_ID" == "$OBSOLETE_PRODUCTS_READ_ID" && "$PRODUCTS_SCOPE_READY" == "true" ]]; then
+    RETIRE_PRODUCTS_READ=true
+  fi
+
+  # Test clients created from an older JSON revision lack the new optional scope,
+  # as creation above is skipped when the client already exists. Fix up mappings.
+  # The draft products:read scope is also removed from clients that already have
+  # it (e.g. dev volumes from the draft PR).
+  CLIENT_SCOPES_READY=true
+  if [[ "$KEYCLOAK_STARTUP" == "dev" ]] || [[ "$KEYCLOAK_STARTUP" == "test" ]]; then
+    if [[ "$PRODUCTS_SCOPE_READY" == "true" ]]; then
+      for CLIENT_ID in OFF test_client test_public_client
+      do
+        CLIENT_UUID=$(/opt/keycloak/bin/kcadm.sh get clients/?clientId=$CLIENT_ID -r openfoodfacts --fields id 2> /dev/null | grep -o '"id"[ ]*:[ ]*"[^"]*"' | head -1 | cut -d'"' -f4)
+        if [[ -z "$CLIENT_UUID" ]]; then
+          echo "$(date -u) *** Failed to find client $CLIENT_ID ***"
+          CLIENT_SCOPES_READY=false
+          continue
+        fi
+        ASSIGNED_SCOPES=$(/opt/keycloak/bin/kcadm.sh get clients/$CLIENT_UUID/optional-client-scopes -r openfoodfacts --fields name 2> /dev/null)
+        if ! echo "$ASSIGNED_SCOPES" | grep -q '"name"[ ]*:[ ]*"products:write"'; then
+          echo "$(date -u) *** Assigning products:write scope to client $CLIENT_ID ***"
+          if /opt/keycloak/bin/kcadm.sh update clients/$CLIENT_UUID/optional-client-scopes/$PRODUCTS_WRITE_ID -r openfoodfacts; then
+            ASSIGNED_SCOPES=$(/opt/keycloak/bin/kcadm.sh get clients/$CLIENT_UUID/optional-client-scopes -r openfoodfacts --fields name 2> /dev/null)
+          else
+            echo "$(date -u) *** Failed to assign products:write scope to client $CLIENT_ID ***"
+          fi
+        fi
+        CLIENT_WRITE_READY=false
+        if echo "$ASSIGNED_SCOPES" | grep -q '"name"[ ]*:[ ]*"products:write"'; then
+          CLIENT_WRITE_READY=true
+        else
+          echo "$(date -u) *** products:write scope is not assigned to client $CLIENT_ID ***"
+          CLIENT_SCOPES_READY=false
+        fi
+        if [[ "$RETIRE_PRODUCTS_READ" == "true" && "$CLIENT_WRITE_READY" == "true" ]] && echo "$ASSIGNED_SCOPES" | grep -q '"name"[ ]*:[ ]*"products:read"'; then
+          echo "$(date -u) *** Removing products:read scope from client $CLIENT_ID ***"
+          if ! /opt/keycloak/bin/kcadm.sh delete clients/$CLIENT_UUID/optional-client-scopes/$OBSOLETE_PRODUCTS_READ_ID -r openfoodfacts; then
+            echo "$(date -u) *** Failed to remove products:read scope from client $CLIENT_ID ***"
+            CLIENT_SCOPES_READY=false
+          fi
+        fi
+      done
+    else
+      CLIENT_SCOPES_READY=false
+    fi
+  fi
+
+  # Finally delete the draft products:read scope itself where it was already
+  # created. Client mappings above are removed first so this works regardless
+  # of whether Keycloak cascades the delete.
+  if [[ "$RETIRE_PRODUCTS_READ" == "true" && "$CLIENT_SCOPES_READY" == "true" ]]; then
+    echo "$(date -u) *** Removing obsolete products:read client scope ***"
+    if ! /opt/keycloak/bin/kcadm.sh delete client-scopes/$OBSOLETE_PRODUCTS_READ_ID -r openfoodfacts; then
+      echo "$(date -u) *** Failed to remove obsolete products:read client scope ***"
+      PRODUCTS_SCOPE_READY=false
+    fi
+  elif [[ "$RETIRE_PRODUCTS_READ" == "true" ]]; then
+    echo "$(date -u) *** Leaving obsolete products:read client scope until client cleanup succeeds ***"
+  elif [[ -n "$PRODUCTS_READ_ID" ]]; then
+    echo "$(date -u) *** Leaving products:read client scope in place (only the draft scope is retired, in dev/test) ***"
+  fi
+
   # Can do further migrations here by comparing DEPLOYED_VERSION and CURRENT_VERSION
 
+  # Only record this image as deployed once the product-token contract is
+  # actually in place. Otherwise a restart of the same image would skip the
+  # reconciliation above and keep the incomplete state forever.
+  if [[ "$PRODUCTS_SCOPE_READY" != "true" || "$CLIENT_SCOPES_READY" != "true" ]]; then
+    echo "$(date -u) *** Product scope migration incomplete; not recording this image as deployed so it will be retried ***"
+    exit 1
+  fi
   cp /opt/off/image_version ~/off/deployed_image_version
 fi
 
