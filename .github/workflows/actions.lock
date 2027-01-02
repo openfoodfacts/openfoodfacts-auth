@@ -34,7 +34,9 @@ workflows:
     '.github/workflows/github-projects.yml':
         - 'actions/add-to-project@main'
         - 'actions/add-to-project@v2.0.1'
+        - 'actions/github-script@v9.0.0'
     '.github/workflows/label.yml':
+        - 'actions/github-script@v9.0.0'
         - 'actions/labeler@v7.0.0'
     '.github/workflows/maven.yml':
         - 'actions/checkout@v7.0.1'
